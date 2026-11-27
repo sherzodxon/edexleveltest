@@ -2,121 +2,524 @@
   "passages": [],
   "questions": [
     {
-      "id": "sample-de-001",
+      "id": "de-a1-01",
       "type": "single",
       "difficulty": 1,
+      "topic": "A1",
       "text": "Ich ___ aus Usbekistan.",
       "options": [
         "komme",
-        "kommst",
         "kommt",
         "kommen"
       ],
       "answer": 0
     },
     {
-      "id": "sample-de-002",
+      "id": "de-a1-02",
       "type": "single",
       "difficulty": 1,
-      "text": "Das ist ___ Buch.",
-      "options": [
-        "der",
-        "die",
-        "das",
-        "den"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "sample-de-003",
-      "type": "single",
-      "difficulty": 1,
+      "topic": "A1",
       "text": "Wie ___ du?",
       "options": [
-        "heiße",
-        "heißt",
         "heißen",
-        "heiß"
+        "heißt",
+        "heiße"
       ],
       "answer": 1
     },
     {
-      "id": "sample-de-004",
+      "id": "de-a1-03",
       "type": "single",
       "difficulty": 1,
-      "text": "Welches Wort passt nicht?",
+      "topic": "A1",
+      "text": "Das ist ___ Bruder.",
       "options": [
-        "Montag",
-        "Dienstag",
-        "Januar",
-        "Freitag"
+        "mein",
+        "meine",
+        "meinen"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
-      "id": "sample-de-005",
+      "id": "de-a1-04",
       "type": "single",
-      "difficulty": 2,
-      "text": "Gestern ___ ich lange gearbeitet.",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Ich ___ 20 Jahre alt.",
       "options": [
         "habe",
         "bin",
-        "hatte",
-        "war"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "sample-de-006",
-      "type": "single",
-      "difficulty": 2,
-      "text": "Ich bleibe heute zu Hause, ___ ich krank bin.",
-      "options": [
-        "weil",
-        "denn",
-        "aber",
-        "oder"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "sample-de-007",
-      "type": "single",
-      "difficulty": 2,
-      "text": "Ich gehe jetzt ___ Supermarkt.",
-      "options": [
-        "in den",
-        "in die",
-        "im",
-        "ins"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "sample-de-008",
-      "type": "single",
-      "difficulty": 3,
-      "text": "Wenn ich mehr Zeit ___, würde ich mehr reisen.",
-      "options": [
-        "habe",
-        "hätte",
-        "hatte",
-        "haben"
+        "ist"
       ],
       "answer": 1
     },
     {
-      "id": "sample-de-009",
+      "id": "de-a1-05",
       "type": "single",
-      "difficulty": 3,
-      "text": "Das ist der Mann, ___ ich gestern geholfen habe.",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Wir ___ Deutsch.",
+      "options": [
+        "lernen",
+        "lernt",
+        "lernst"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a1-06",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Ich habe ___ Apfel.",
+      "options": [
+        "eine",
+        "einen",
+        "ein"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-a1-07",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Heute ___ ich zur Schule.",
+      "options": [
+        "gehe",
+        "geht",
+        "gehst"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a1-08",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Was ist das Gegenteil von „groß“?",
+      "options": [
+        "lang",
+        "klein",
+        "alt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-a1-09",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "___ Uhr ist es?",
+      "options": [
+        "Wie viel",
+        "Wie viele",
+        "Wo"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a1-10",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "A1",
+      "text": "Ich ___ heute nicht arbeiten.",
+      "options": [
+        "muss",
+        "müssen",
+        "musst"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-01",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Gestern ___ ich meine Freundin besucht.",
+      "options": [
+        "habe",
+        "bin",
+        "hatte"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-02",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Ich fahre jeden Tag ___ dem Bus zur Arbeit.",
+      "options": [
+        "mit",
+        "bei",
+        "nach"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-03",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Wenn ich Zeit ___, besuche ich dich.",
+      "options": [
+        "habe",
+        "hatte",
+        "haben"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-04",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Meine Schwester ist ___ als ich.",
+      "options": [
+        "groß",
+        "größer",
+        "am größten"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-a2-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Ich interessiere mich ___ Musik.",
+      "options": [
+        "für",
+        "an",
+        "über"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-06",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Er kann sehr gut Deutsch ___.",
+      "options": [
+        "sprechen",
+        "spricht",
+        "gesprochen"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Ich stehe jeden Morgen um 7 Uhr ___.",
+      "options": [
+        "auf",
+        "an",
+        "ein"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-a2-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Ich habe keine Zeit, ___ ich muss arbeiten.",
+      "options": [
+        "aber",
+        "denn",
+        "oder"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-a2-09",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Das ist der Mann, ___ hier arbeitet.",
       "options": [
         "der",
         "den",
-        "dem",
-        "dessen"
+        "dem"
       ],
-      "answer": 2
+      "answer": 0
+    },
+    {
+      "id": "de-a2-10",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "A2",
+      "text": "Ich freue mich ___ deinen Besuch.",
+      "options": [
+        "auf",
+        "an",
+        "mit"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b1-01",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Obwohl er krank ___, ging er zur Arbeit.",
+      "options": [
+        "ist",
+        "war",
+        "wäre"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-02",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Wenn ich mehr Geld hätte, ___ ich ein Auto kaufen.",
+      "options": [
+        "werde",
+        "würde",
+        "will"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-03",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Sie hat vergessen, die Tür ___.",
+      "options": [
+        "abschließen",
+        "abzuschließen",
+        "abgeschlossen"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-04",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Ich weiß nicht, ___ er heute kommt.",
+      "options": [
+        "ob",
+        "dass",
+        "denn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b1-05",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Der Brief ___ gestern geschrieben.",
+      "options": [
+        "hat",
+        "wurde",
+        "ist"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-06",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Nachdem ich gegessen ___, ging ich spazieren.",
+      "options": [
+        "habe",
+        "hatte",
+        "bin"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-07",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Er wartet schon seit einer Stunde ___ den Bus.",
+      "options": [
+        "auf",
+        "für",
+        "über"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b1-08",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Ich bin daran gewöhnt, früh ___.",
+      "options": [
+        "aufstehen",
+        "aufzustehen",
+        "aufgestanden"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b1-09",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Sie fragte mich, wo ich ___.",
+      "options": [
+        "wohne",
+        "wohnst",
+        "wohnen"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b1-10",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B1",
+      "text": "Je mehr man übt, ___ besser wird man.",
+      "options": [
+        "desto",
+        "weil",
+        "damit"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-01",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Hätte ich das früher gewusst, ___ ich anders gehandelt.",
+      "options": [
+        "habe",
+        "hätte",
+        "würde"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b2-02",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Er behauptet, den Bericht bereits ___.",
+      "options": [
+        "gelesen zu haben",
+        "zu lesen",
+        "gelesen haben"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-03",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Die Entscheidung muss bis morgen ___ werden.",
+      "options": [
+        "treffen",
+        "getroffen",
+        "getreffen"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b2-04",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Obwohl er viel gelernt hatte, ___ er die Prüfung nicht.",
+      "options": [
+        "bestand",
+        "bestanden",
+        "bestehen"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-05",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Das ist ein Problem, ___ Lösung schwierig ist.",
+      "options": [
+        "dessen",
+        "deren",
+        "dem"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-06",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Er arbeitet sehr sorgfältig, ___ keine Fehler passieren.",
+      "options": [
+        "damit",
+        "obwohl",
+        "während"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-07",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Ich hätte gern gewusst, warum er nicht ___ ist.",
+      "options": [
+        "gekommen",
+        "kommen",
+        "kommt"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-08",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Die Firma hat beschlossen, neue Mitarbeiter ___.",
+      "options": [
+        "einstellen",
+        "einzustellen",
+        "eingestellt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "de-b2-09",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Er ist nicht nur intelligent, ___ auch sehr fleißig.",
+      "options": [
+        "sondern",
+        "aber",
+        "denn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "de-b2-10",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "B2",
+      "text": "Die Zahl der Arbeitslosen ist im letzten Jahr ___.",
+      "options": [
+        "gestiegen",
+        "steigen",
+        "steigert"
+      ],
+      "answer": 0
     }
   ]
 }

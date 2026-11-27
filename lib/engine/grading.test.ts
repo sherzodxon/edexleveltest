@@ -50,8 +50,23 @@ describe("resolveBand — bands from data/subjects.json", () => {
     [79, "B2"],
     [80, "C1"],
     [100, "C1"],
-  ])("german/arabic %s -> %s", (p, expected) => {
-    for (const id of ["german", "arabic"]) expect(code(subject(id), p)).toBe(expected);
+  ])("arabic %s -> %s", (p, expected) => {
+    expect(code(subject("arabic"), p)).toBe(expected);
+  });
+
+  // German key (40 questions): 0-10 A1, 11-20 A2, 21-30 B1, 31-40 B2.
+  it.each([
+    [0, "A1"],
+    [10, "A1"],
+    [11, "A2"],
+    [20, "A2"],
+    [21, "B1"],
+    [30, "B1"],
+    [31, "B2"],
+    [40, "B2"],
+  ])("german 40 questions, %s correct -> %s", (c, expected) => {
+    const { questions, answers } = sheet(40, c);
+    expect(buildResult(subject("german"), questions, answers, { startedAt: 0, finishedAt: 0 }).band.code).toBe(expected);
   });
 
   // Russian academy key (20 questions): 0-9 A1, 10-15 A2, 16-20 B1.

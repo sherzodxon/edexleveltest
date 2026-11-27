@@ -90,22 +90,17 @@
       {
         "code": "A2",
         "label": "Elementary",
-        "min": 20
+        "min": 27.5
       },
       {
         "code": "B1",
         "label": "Intermediate",
-        "min": 40
+        "min": 52.5
       },
       {
         "code": "B2",
         "label": "Upper-Intermediate",
-        "min": 60
-      },
-      {
-        "code": "C1",
-        "label": "Advanced",
-        "min": 80
+        "min": 77.5
       }
     ]
   },
