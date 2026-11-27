@@ -91,7 +91,7 @@ export default function RegisterPage() {
           />
         </div>
 
-        <Button type="submit" className="mt-6 self-start">
+        <Button type="submit" className="mt-6 self-stretch sm:self-start">
           {m.common.continue}
           <ArrowRight className="size-6" strokeWidth={1.75} />
         </Button>

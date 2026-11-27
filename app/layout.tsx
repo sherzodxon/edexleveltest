@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans_Arabic, JetBrains_Mono, Onest } from "next/font/google";
 import { Providers } from "@/components/ui/Providers";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 // next/font self-hosts these at build time: no runtime request to Google.
@@ -21,6 +22,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "EdEx Academy — Kirish testi",
   description: "Bilim darajangizni aniqlaymiz",
   appleWebApp: { capable: true, title: "EdEx Academy", statusBarStyle: "default" },

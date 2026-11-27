@@ -37,7 +37,7 @@ export function IntroScreen({ subjectId }: { subjectId: string }) {
             <SubjectIcon id={subjectId} className="size-8" />
           </span>
           <p className="mt-6 text-lg font-medium text-sand-500">{m.intro.title}</p>
-          <h1 className="mt-1 text-5xl font-semibold tracking-[-0.025em]">{subject.name[locale]}</h1>
+          <h1 className="mt-1 text-4xl font-semibold sm:text-5xl tracking-[-0.025em]">{subject.name[locale]}</h1>
 
           <div className="mt-8 grid grid-cols-2 gap-4">
             <Stat icon={<ListChecks className="size-6" strokeWidth={1.5} />} label={m.intro.questions} value={String(servedCount(subject))} />
@@ -73,7 +73,7 @@ function Stat({ icon, label, value }: { icon: React.ReactNode; label: string; va
         {icon}
         <span className="text-base font-medium">{label}</span>
       </div>
-      <div className="mt-2 text-3xl font-semibold tabular-nums">{value}</div>
+      <div className="mt-2 text-2xl font-semibold whitespace-nowrap tabular-nums sm:text-3xl">{value}</div>
     </div>
   );
 }

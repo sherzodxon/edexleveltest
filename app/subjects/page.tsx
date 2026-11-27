@@ -30,7 +30,7 @@ export default function SubjectsPage() {
   return (
     <Screen onBack={() => router.push("/register")} backLabel={m.common.back} right={<StepLabel>{fill(m.common.step, { n: 2 })}</StepLabel>}>
       <div className="mx-auto w-full max-w-5xl pt-4 landscape:pt-0">
-        <h1 className="text-4xl font-semibold tracking-[-0.02em]">{m.subjects.title}</h1>
+        <h1 className="text-3xl font-semibold tracking-[-0.02em] sm:text-4xl">{m.subjects.title}</h1>
         <p className="mt-3 text-xl text-ink-muted">{m.subjects.subtitle}</p>
 
         {groups.map((g, gi) => (
@@ -38,7 +38,7 @@ export default function SubjectsPage() {
             <h2 className="mb-4 text-sm font-semibold tracking-[0.2em] text-sand-500 uppercase">
               {m.subjects[g]}
             </h2>
-            <div className="grid grid-cols-2 gap-4 landscape:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {subjects
                 .filter((s) => s.group === g)
                 .map((s, i) => (

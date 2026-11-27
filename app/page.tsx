@@ -25,10 +25,10 @@ export default function WelcomePage() {
   if (!ok) return null;
 
   return (
-    <main className="relative flex h-dvh flex-col overflow-hidden px-8 pt-[max(env(safe-area-inset-top),2rem)] pb-[max(env(safe-area-inset-bottom),2rem)]">
+    <main className="relative flex h-dvh flex-col overflow-hidden px-5 sm:px-8 pt-[max(env(safe-area-inset-top),2rem)] pb-[max(env(safe-area-inset-bottom),2rem)]">
       <BrandBackdrop />
 
-      <header className="flex justify-end">
+      <header className="mx-auto flex w-full max-w-6xl justify-end">
         <motion.div {...rise(0.2)}>
           <LanguageSwitch label={t.language} />
         </motion.div>
@@ -47,7 +47,7 @@ export default function WelcomePage() {
         </motion.p>
         <motion.h1
           {...rise(2.2, 0.01)}
-          className="mt-4 max-w-[18ch] text-5xl leading-[1.08] font-semibold tracking-[-0.025em] text-ink md:text-6xl"
+          className="mt-4 max-w-[18ch] text-4xl leading-[1.08] font-semibold tracking-[-0.025em] text-ink sm:text-5xl md:text-6xl"
         >
           {t.tagline}
         </motion.h1>
@@ -58,8 +58,8 @@ export default function WelcomePage() {
           {t.subtitle}
         </motion.p>
 
-        <motion.div {...rise(2.45)} className="mt-12">
-          <Button className="min-w-72" onClick={() => router.push("/register")}>
+        <motion.div {...rise(2.45)} className="mt-12 flex w-full justify-center">
+          <Button className="w-full max-w-72 sm:min-w-72" onClick={() => router.push("/register")}>
             {t.start}
           </Button>
         </motion.div>

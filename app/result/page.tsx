@@ -12,6 +12,7 @@ import { useFlowGuard } from "@/lib/flow";
 import { dateTime, duration, formatPhone, isCodedBand, localized, phoneDigits, t as fill } from "@/lib/i18n/format";
 import { useLocale, useMessages } from "@/lib/store/locale";
 import { useSession } from "@/lib/store/session";
+import { SITE_HOST } from "@/lib/site";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -49,7 +50,7 @@ function Result() {
         <p className="text-sm text-ink-muted tabular-nums">{dateTime(result.finishedAt)}</p>
       </div>
 
-      <div className="mx-auto grid w-full max-w-6xl gap-8 pt-2 landscape:grid-cols-[1fr_1.2fr] landscape:gap-12 print:max-w-none print:grid-cols-2 print:gap-6 print:pt-0">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)] gap-8 pt-2 landscape:grid-cols-[1fr_1.2fr] landscape:gap-12 print:max-w-none print:grid-cols-[1fr_1.15fr] print:gap-6 print:pt-0">
         {/* Left: level */}
         <section className="flex flex-col">
           <p className="text-sm font-semibold tracking-[0.2em] text-sand-500 uppercase">{m.result.yourLevel}</p>
@@ -58,18 +59,18 @@ function Result() {
             initial={{ opacity: 0, y: 10, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ delay: badgeDelay, duration: 0.5, ease }}
-            className="mt-4 rounded-[2rem] bg-ink p-8 text-white print:bg-white print:p-6 print:text-ink print:ring-2 print:ring-brand-500"
+            className="mt-4 rounded-[2rem] border-2 border-transparent bg-ink p-6 text-white sm:p-8 print:border-brand-500 print:bg-white print:p-6 print:text-ink"
           >
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-5 sm:gap-6">
               {coded ? (
-                <span className="text-7xl leading-none font-semibold tracking-[-0.03em] text-brand-400 print:text-brand-700">{band.code}</span>
+                <span className="text-6xl leading-none font-semibold sm:text-7xl tracking-[-0.03em] text-brand-400 print:text-brand-700">{band.code}</span>
               ) : (
                 <span className="grid size-20 place-items-center rounded-3xl bg-brand-500/15">
                   <LogoMark size={40} />
                 </span>
               )}
               <div>
-                <p className="text-3xl leading-tight font-semibold tracking-tight">
+                <p className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl">
                   {coded ? (band.label as string) : `${localized(band.label, locale)} ${m.result.level}`}
                 </p>
                 <p className="mt-1 text-lg text-white/60 print:text-ink-muted">{subject?.name[locale]}</p>
@@ -97,7 +98,7 @@ function Result() {
 
         {/* Right: scale, topics, meta */}
         <section className="flex flex-col gap-6">
-          <div className="rounded-[var(--radius-card)] bg-white p-7 ring-1 ring-sand-200">
+          <div className="rounded-[var(--radius-card)] bg-white p-6 ring-1 ring-sand-200 sm:p-7">
             <p className="text-sm font-semibold tracking-[0.2em] text-sand-500 uppercase">{m.result.scale}</p>
             <BandScale bands={subject?.bands ?? [band]} percent={result.percent} activeIndex={result.bandIndex} locale={locale} />
             <p className="mt-5 text-lg text-ink-soft">
@@ -131,7 +132,7 @@ function Result() {
             </div>
           )}
 
-          <dl className="grid grid-cols-2 gap-x-6 gap-y-5 rounded-[var(--radius-card)] bg-white p-7 ring-1 ring-sand-200">
+          <dl className="grid gap-x-6 gap-y-5 rounded-[var(--radius-card)] bg-white p-6 sm:grid-cols-2 sm:p-7 print:grid-cols-2 print:gap-x-4 print:p-6 ring-1 ring-sand-200">
             <Meta icon={<UserRound />} label={m.result.candidate} value={candidate?.fullName ?? "—"} />
             <Meta icon={<CheckCheck />} label={m.result.subject} value={subject?.name[locale] ?? "—"} />
             <Meta icon={<CalendarDays />} label={m.result.date} value={dateTime(result.finishedAt)} />
@@ -140,15 +141,21 @@ function Result() {
           </dl>
 
           <div className="flex gap-3 self-stretch landscape:self-end print:hidden">
-            <Button variant="ghost" onClick={() => window.print()} className="flex-1 landscape:flex-none">
+            <Button variant="ghost" onClick={() => window.print()} className="flex-1 px-5! whitespace-nowrap sm:px-10! landscape:flex-none">
               <Printer className="size-6" strokeWidth={1.75} />
               {m.result.print}
             </Button>
-            <Button onClick={() => setDone(true)} className="flex-1 landscape:min-w-64 landscape:flex-none">
+            <Button onClick={() => setDone(true)} className="flex-1 px-5! whitespace-nowrap sm:px-10! landscape:min-w-64 landscape:flex-none">
               {m.result.done}
             </Button>
           </div>
         </section>
+      </div>
+
+      {/* Print-only footer: replaces the browser header/footer, which @page margin 0 removes. */}
+      <div className="mt-8 hidden justify-between border-t border-sand-300 pt-3 text-sm text-ink-muted print:flex">
+        <span>EdEx Academy · {m.result.printTitle}</span>
+        <span>{SITE_HOST}</span>
       </div>
 
       <AnimatePresence>
@@ -187,7 +194,7 @@ function Meta({ icon, label, value }: { icon: ReactNode; label: string; value: s
       <span className="mt-0.5 text-sand-400 [&>svg]:size-5 [&>svg]:stroke-[1.75]">{icon}</span>
       <div className="min-w-0">
         <dt className="text-sm text-sand-500">{label}</dt>
-        <dd className="truncate text-lg font-medium">{value}</dd>
+        <dd className="text-lg font-medium break-words print:text-base print:whitespace-nowrap">{value}</dd>
       </div>
     </div>
   );

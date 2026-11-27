@@ -66,11 +66,12 @@ function RunningTest() {
       <BrandBackdrop />
 
       {/* Top bar */}
-      <header className="shrink-0 px-8 pt-[max(env(safe-area-inset-top),1rem)]">
-        <div className="flex min-h-16 items-center gap-4">
-          <div className="min-w-0 flex-1">
-            <p className="truncate text-lg font-semibold tracking-tight">{test.subject.name[locale]}</p>
-            <p className="text-base text-sand-500 tabular-nums">
+      <header className="shrink-0 px-5 sm:px-8 pt-[max(env(safe-area-inset-top),1rem)]">
+        <div className="mx-auto w-full max-w-6xl">
+        <div className="flex min-h-16 items-center gap-2 sm:gap-4">
+          <div className="min-w-fit flex-1 sm:min-w-0">
+            <p className="hidden truncate text-lg font-semibold tracking-tight sm:block">{test.subject.name[locale]}</p>
+            <p className="text-lg font-semibold whitespace-nowrap tabular-nums sm:text-base sm:font-normal sm:text-sand-500">
               {current + 1} / {total}
             </p>
           </div>
@@ -78,16 +79,16 @@ function RunningTest() {
           <div
             role="timer"
             aria-live={warn ? "polite" : "off"}
-            className={`flex min-h-12 items-center gap-2 rounded-full px-4 text-xl font-semibold tabular-nums transition-colors duration-500 ${
+            className={`flex min-h-12 items-center gap-2 rounded-full px-3 text-lg font-semibold sm:px-4 sm:text-xl tabular-nums transition-colors duration-500 ${
               warn ? "bg-alert-50 text-alert-600" : "bg-white text-ink ring-1 ring-sand-200"
             }`}
           >
-            <Clock className={`size-5 ${warn ? "animate-pulse" : "text-sand-500"}`} strokeWidth={1.75} />
+            <Clock className={`hidden size-5 sm:block ${warn ? "animate-pulse" : "text-sand-500"}`} strokeWidth={1.75} />
             {clock(left)}
             {warn && <span className="sr-only">{m.test.timeLow}</span>}
           </div>
 
-          <Button variant="ghost" className="min-h-14 px-6 text-lg" onClick={() => setConfirmOpen(true)}>
+          <Button variant="ghost" className="min-h-14 px-3.5! text-base whitespace-nowrap sm:px-6! sm:text-lg" onClick={() => setConfirmOpen(true)}>
             {m.test.finish}
           </Button>
         </div>
@@ -99,6 +100,7 @@ function RunningTest() {
             animate={{ width: `${(answeredCount / total) * 100}%` }}
             transition={{ duration: 0.5, ease }}
           />
+        </div>
         </div>
       </header>
 
@@ -117,7 +119,7 @@ function RunningTest() {
             animate="center"
             exit="exit"
             transition={{ duration: 0.24, ease }}
-            className={`h-full px-8 py-8 ${passage ? "" : "overflow-y-auto"}`}
+            className={`h-full px-5 sm:px-8 py-6 sm:py-8 ${passage ? "" : "overflow-y-auto"}`}
           >
             <QuestionView
               question={q}
@@ -133,33 +135,35 @@ function RunningTest() {
       </section>
 
       {/* Bottom bar */}
-      <footer className="flex shrink-0 items-center gap-4 border-t border-sand-200 bg-sand-50/90 px-8 pt-4 pb-[max(env(safe-area-inset-bottom),1rem)] backdrop-blur">
-        <Button variant="ghost" onClick={() => goTo(current - 1)} disabled={current === 0} className="min-w-40 disabled:opacity-40">
+      <footer className="shrink-0 border-t border-sand-200 bg-sand-50/90 px-5 sm:px-8 pt-4 pb-[max(env(safe-area-inset-bottom),1rem)] backdrop-blur">
+        <div className="mx-auto flex w-full max-w-6xl items-center gap-2 sm:gap-4">
+        <Button variant="ghost" onClick={() => goTo(current - 1)} disabled={current === 0} className="min-w-16 px-4! disabled:opacity-40 sm:min-w-40 sm:px-10!" aria-label={m.test.prev}>
           <ChevronLeft className="size-6" strokeWidth={1.75} />
-          {m.test.prev}
+          <span className="hidden sm:inline">{m.test.prev}</span>
         </Button>
 
         <button
           onClick={() => setMapOpen(true)}
-          className="mx-auto flex min-h-14 items-center gap-3 rounded-2xl px-5 text-lg font-medium text-ink-soft active:bg-sand-100"
+          className="mx-auto flex min-h-14 items-center gap-3 rounded-2xl px-3 sm:px-5 text-lg font-medium text-ink-soft active:bg-sand-100"
         >
           <LayoutGrid className="size-5" strokeWidth={1.75} />
-          {m.test.map}
+          <span className="hidden sm:inline">{m.test.map}</span>
           <span className="text-sand-500 tabular-nums">
             {answeredCount}/{total}
           </span>
         </button>
 
         {isLast ? (
-          <Button onClick={() => setConfirmOpen(true)} className="min-w-40">
+          <Button onClick={() => setConfirmOpen(true)} className="min-w-28 px-6! sm:min-w-40 sm:px-10!">
             {m.test.finish}
           </Button>
         ) : (
-          <Button onClick={() => goTo(current + 1)} className="min-w-40">
+          <Button onClick={() => goTo(current + 1)} className="min-w-28 px-6! sm:min-w-40 sm:px-10!">
             {m.test.next}
             <ChevronRight className="size-6" strokeWidth={1.75} />
           </Button>
         )}
+        </div>
       </footer>
 
       <Overlay open={mapOpen} onClose={() => setMapOpen(false)} label={m.test.mapTitle}>

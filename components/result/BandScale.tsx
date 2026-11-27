@@ -42,7 +42,7 @@ export function BandScale({ bands, percent, activeIndex, locale, delay = 0.3 }: 
           <div className="absolute bottom-5 left-1/2 -translate-x-1/2 rounded-lg bg-ink px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-white tabular-nums">
             {Math.round(percent)}%
           </div>
-          <div className="-mt-1.5 size-6 rounded-full border-4 border-white bg-ink shadow-md" />
+          <div className="-mt-1.5 size-6 rounded-full border-4 border-white bg-ink shadow-md print:shadow-none" />
         </motion.div>
       </div>
 

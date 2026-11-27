@@ -27,7 +27,8 @@ export function Screen({ children, onBack, backLabel, right, className = "", adm
   return (
     <main className="relative flex h-dvh flex-col overflow-hidden print:h-auto print:overflow-visible">
       <BrandBackdrop />
-      <header className="flex min-h-20 print:hidden shrink-0 items-center justify-between gap-4 px-8 pt-[max(env(safe-area-inset-top),1rem)]">
+      <header className="shrink-0 px-5 sm:px-8 pt-[max(env(safe-area-inset-top),1rem)] print:hidden">
+        <div className="mx-auto flex min-h-20 w-full max-w-6xl items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           {onBack ? (
             <button
@@ -44,8 +45,9 @@ export function Screen({ children, onBack, backLabel, right, className = "", adm
           )}
         </div>
         {right}
+        </div>
       </header>
-      <div className={`min-h-0 flex-1 overflow-y-auto px-8 print:overflow-visible print:p-0 pb-[max(env(safe-area-inset-bottom),2rem)] ${className}`}>
+      <div className={`min-h-0 flex-1 overflow-y-auto px-5 sm:px-8 print:overflow-visible print:p-0 pb-[max(env(safe-area-inset-bottom),2rem)] ${className}`}>
         {children}
       </div>
     </main>
