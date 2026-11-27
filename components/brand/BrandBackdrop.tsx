@@ -1,4 +1,14 @@
-import { SHIELD_OUTLINE, STAR } from "./paths";
+import type { CSSProperties } from "react";
+import { BOOK, STAR } from "./paths";
+
+/** The logo's book-and-star, scattered near the edges so it never sits behind content. */
+const GLYPHS: { at: CSSProperties; size: number; rotate: number; opacity: number }[] = [
+  { at: { left: "4%", top: "14%" }, size: 13, rotate: -12, opacity: 0.032 },
+  { at: { right: "6%", top: "30%" }, size: 17, rotate: 10, opacity: 0.028 },
+  { at: { left: "9%", bottom: "10%" }, size: 19, rotate: 8, opacity: 0.026 },
+  { at: { right: "14%", bottom: "6%" }, size: 11, rotate: -16, opacity: 0.035 },
+  { at: { left: "44%", top: "4%" }, size: 8, rotate: 14, opacity: 0.028 },
+];
 
 /** Static, near-invisible brand geometry behind screens. */
 export function BrandBackdrop() {
@@ -21,13 +31,19 @@ export function BrandBackdrop() {
         </defs>
         <rect width="100%" height="100%" fill="url(#edex-stars)" mask="url(#edex-mask)" />
       </svg>
-      <svg
-        viewBox="140 120 360 426"
-        className="absolute -right-[12vmin] -bottom-[18vmin] h-[78vmin] text-brand-600 opacity-[0.06]"
-      >
-        <path d={SHIELD_OUTLINE} fill="none" stroke="currentColor" strokeWidth={2} />
-        <path d={SHIELD_OUTLINE} fill="none" stroke="currentColor" strokeWidth={1} transform="translate(320 330) scale(0.9) translate(-320 -330)" />
-      </svg>
+      {GLYPHS.map((g, i) => (
+        <svg
+          key={i}
+          viewBox="205 196 230 230"
+          className="absolute text-brand-700"
+          style={{ ...g.at, width: `${g.size}vmin`, height: `${g.size}vmin`, transform: `rotate(${g.rotate}deg)`, opacity: g.opacity }}
+        >
+          <g fill="currentColor" stroke="currentColor" strokeWidth={8} strokeLinejoin="round">
+            <path d={STAR} />
+            <path d={BOOK} />
+          </g>
+        </svg>
+      ))}
     </div>
   );
 }
