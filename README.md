@@ -25,15 +25,18 @@ npm run dev                  # http://localhost:3000
 |---|---|---|
 | `NEXT_PUBLIC_RESET_PIN` | brauzer bundle’i | Yashirin menyu PIN’i (logoni 3 s bosib turish). Build paytida kodga yoziladi. |
 | `TELEGRAM_BOT_TOKEN` | faqat server | @BotFather bergan token |
-| `TELEGRAM_CHAT_ID` | faqat server | Natija keladigan chat (admin user id) |
+| `TELEGRAM_CHAT_ID` | faqat server | Natija keladigan chat(lar). Bir nechta admin: `111,222,333` |
 
 Telegram sozlanmagan bo‘lsa ham ilova ishlaydi: natijalar planshetdagi navbatda turadi va sozlangach yuboriladi.
 
-### Telegram: natija adminga kelishi uchun
+### Telegram: natija adminlarga kelishi uchun
 
 1. `@BotFather` → `/newbot` → token oling.
-2. Admin o‘z Telegram’idan botga **`/start`** yozadi (bot birinchi bo‘lib yoza olmaydi).
-3. `https://api.telegram.org/bot<TOKEN>/getUpdates` → `"chat":{"id": 123456789}` — shu son `TELEGRAM_CHAT_ID`.
+2. Har bir admin o‘z Telegram’idan botga **`/start`** yozadi (bot birinchi bo‘lib yoza olmaydi).
+3. `https://api.telegram.org/bot<TOKEN>/getUpdates` → har adminning `"chat":{"id": 123456789}` soni.
+4. `TELEGRAM_CHAT_ID` ga vergul bilan yozing: `111111111,222222222`. O‘zgartirgach — **Redeploy**.
+
+Kamida bitta adminga yetib borsa, natija yuborilgan hisoblanadi (qolganlarga qayta yuborilmaydi, aks holda takror xabar keladi). Yetmagan chat ID Vercel loglarida `[submit] chat … failed` bo‘lib ko‘rinadi.
 
 ## Vercel’ga joylash
 

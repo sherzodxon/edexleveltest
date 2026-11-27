@@ -3,7 +3,7 @@ import { POST } from "@/app/api/submit/route";
 import { getSubject } from "@/lib/data";
 import { flush } from "./flush";
 import { SubmitSchema, type SubmitPayload } from "./schema";
-import { checkPayload, formatMessage, tashkentTime } from "./telegram";
+import { checkPayload, formatMessage, parseChatIds, tashkentTime } from "./telegram";
 
 const base: SubmitPayload = {
   id: "1700000000000-english",
@@ -90,11 +90,56 @@ describe("POST /api/submit", () => {
     expect(sent.text).toContain("Aziza");
   });
 
+  it("parses several chat ids", () => {
+    expect(parseChatIds("111, 222 ,333")).toEqual(["111", "222", "333"]);
+    expect(parseChatIds("111 222\n111")).toEqual(["111", "222"]); // spaces, newline, duplicate
+    expect(parseChatIds(" , ")).toEqual([]);
+    expect(parseChatIds(undefined)).toEqual([]);
+  });
+
+  it("503 when TELEGRAM_CHAT_ID holds no ids", async () => {
+    process.env.TELEGRAM_CHAT_ID = " , ";
+    expect((await POST(req(base))).status).toBe(503);
+  });
+
+  it("sends the same message to every chat id", async () => {
+    process.env.TELEGRAM_CHAT_ID = "111,222";
+    const res = await POST(req(base));
+    expect(res.status).toBe(200);
+    expect(await res.json()).toMatchObject({ delivered: 2, failed: 0 });
+    const ids = telegram.mock.calls.map(([, init]) => JSON.parse(String(init?.body)).chat_id);
+    expect(ids.sort()).toEqual(["111", "222"]);
+  });
+
+  it("200 when at least one chat got it (no retry, so nobody gets a duplicate); logs the failed id", async () => {
+    process.env.TELEGRAM_CHAT_ID = "111,222";
+    const err = vi.spyOn(console, "error").mockImplementation(() => {});
+    telegram.mockImplementation(async (_u, init) =>
+      new Response("{}", { status: JSON.parse(String(init?.body)).chat_id === "222" ? 400 : 200 }),
+    );
+    const res = await POST(req(base));
+    expect(res.status).toBe(200);
+    expect(await res.json()).toMatchObject({ delivered: 1, failed: 1 });
+    expect(err).toHaveBeenCalledWith(expect.stringContaining("chat 222 failed"));
+    expect(String(err.mock.calls)).not.toContain("123:abc"); // token never logged
+    err.mockRestore();
+  });
+
+  it("502 when every chat fails", async () => {
+    process.env.TELEGRAM_CHAT_ID = "111,222";
+    const err = vi.spyOn(console, "error").mockImplementation(() => {});
+    telegram.mockResolvedValue(new Response("{}", { status: 403 }));
+    expect((await POST(req(base))).status).toBe(502);
+    err.mockRestore();
+  });
+
   it("502 when Telegram fails or is unreachable", async () => {
+    const err = vi.spyOn(console, "error").mockImplementation(() => {});
     telegram.mockResolvedValueOnce(new Response("{}", { status: 500 }));
     expect((await POST(req(base))).status).toBe(502);
     telegram.mockRejectedValueOnce(new TypeError("network"));
     expect((await POST(req(base))).status).toBe(502);
+    err.mockRestore();
   });
 });
 

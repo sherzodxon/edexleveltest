@@ -6,6 +6,9 @@ import type { z } from "zod";
 
 type Payload = z.output<typeof SubmitSchema>;
 
+/** TELEGRAM_CHAT_ID may list several chats: "111,222" (commas and/or spaces). */
+export const parseChatIds = (v: string | undefined) => [...new Set((v ?? "").split(/[\s,]+/).filter(Boolean))];
+
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const pct = (c: number, t: number) => Math.round((c * 100) / t);
 
