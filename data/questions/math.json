@@ -1,0 +1,146 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "sample-math-001",
+      "type": "math",
+      "difficulty": 1,
+      "topic": "Arifmetika",
+      "text": "$200$ ning $15\\%$ i nechaga teng?",
+      "options": [
+        "$20$",
+        "$25$",
+        "$30$",
+        "$35$"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-math-002",
+      "type": "math",
+      "difficulty": 1,
+      "topic": "Arifmetika",
+      "text": "Hisoblang: $\\dfrac{3}{4} + \\dfrac{1}{8}$",
+      "options": [
+        "$\\dfrac{7}{8}$",
+        "$\\dfrac{4}{12}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{5}{8}$"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-math-003",
+      "type": "math",
+      "difficulty": 1,
+      "topic": "Algebra",
+      "text": "Tenglamani yeching: $2x + 5 = 17$",
+      "options": [
+        "$x = 5$",
+        "$x = 6$",
+        "$x = 11$",
+        "$x = 7$"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-math-004",
+      "type": "math",
+      "difficulty": 2,
+      "topic": "Algebra",
+      "text": "$x^2 - 5x + 6 = 0$ tenglama ildizlarining yigʻindisi nechaga teng?",
+      "options": [
+        "$-5$",
+        "$6$",
+        "$5$",
+        "$-6$"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-math-005",
+      "type": "math",
+      "difficulty": 2,
+      "topic": "Algebra",
+      "text": "Soddalashtiring: $(a + b)^2 - (a - b)^2$",
+      "options": [
+        "$2ab$",
+        "$4ab$",
+        "$2a^2 + 2b^2$",
+        "$0$"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-math-006",
+      "type": "math",
+      "difficulty": 2,
+      "topic": "Funksiyalar",
+      "text": "$f(x) = 3x - 2$ boʻlsa, $f(4)$ ni toping.",
+      "options": [
+        "$10$",
+        "$12$",
+        "$14$",
+        "$9$"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-math-007",
+      "type": "image",
+      "difficulty": 2,
+      "topic": "Geometriya",
+      "text": "Rasmda toʻgʻri burchakli uchburchak berilgan. Gipotenuza c ni toping.",
+      "image": "/questions/math/right-triangle.svg",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "√28"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-math-008",
+      "type": "math",
+      "difficulty": 3,
+      "topic": "Funksiyalar",
+      "text": "$\\log_2 32$ ning qiymati nechaga teng?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$16$"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-math-009",
+      "type": "math",
+      "difficulty": 3,
+      "topic": "Geometriya",
+      "text": "Radiusi $5$ ga teng doiraning yuzi nechaga teng?",
+      "options": [
+        "$10\\pi$",
+        "$25\\pi$",
+        "$5\\pi$",
+        "$50\\pi$"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-math-010",
+      "type": "math",
+      "difficulty": 3,
+      "topic": "Algebra",
+      "text": "Tengsizlikni yeching: $\\dfrac{x - 3}{x + 2} \\le 0$",
+      "options": [
+        "$(-2;\\,3]$",
+        "$[-2;\\,3]$",
+        "$(-\\infty;\\,-2) \\cup [3;\\,+\\infty)$",
+        "$(-2;\\,3)$"
+      ],
+      "answer": 0
+    }
+  ]
+}

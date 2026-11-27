@@ -1,0 +1,743 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "pr-algo-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Algoritm nima?",
+      "options": [
+        "Faqat dasturchilar tushunadigan maxsus til",
+        "Internetdagi ma'lumotlar bazasi",
+        "Kompyuterning ichki qurilmasi",
+        "Masalani yechish uchun aniq tartibda bajariladigan qadamlar ketma-ketligi"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-algo-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Ketma-ketlikni davom ettiring: 2, 4, 8, 16, ?",
+      "options": [
+        "24",
+        "20",
+        "32",
+        "18"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-03",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Ketma-ketlikni davom ettiring: 1, 1, 2, 3, 5, 8, ?",
+      "options": [
+        "16",
+        "10",
+        "13",
+        "11"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-04",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "«Barcha mushuklar hayvon. Barsik — mushuk.» Bundan qanday xulosa kelib chiqadi?",
+      "options": [
+        "Hech qanday xulosa chiqmaydi",
+        "Barsik mushuk emas",
+        "Barsik — hayvon",
+        "Barcha hayvonlar mushuk"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-05",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Blok-sxemada romb (♢) shakli nimani bildiradi?",
+      "options": [
+        "Algoritm boshlanishi yoki tugashi",
+        "Ma'lumot kiritish",
+        "Hisoblash amali",
+        "Shartni tekshirish (tarmoqlanish)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-algo-06",
+      "type": "code",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "x = 7 bo'lsa, quyidagi dastur nimani chiqaradi?",
+      "code": "let x = 7;\nif (x % 2 === 0) {\n  console.log(\"juft\");\n} else {\n  console.log(\"toq\");\n}",
+      "language": "javascript",
+      "options": [
+        "toq",
+        "juft",
+        "7",
+        "Hech narsa chiqarmaydi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-algo-07",
+      "type": "code",
+      "difficulty": 1,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Dastur ishlagandan keyin s o'zgaruvchisining qiymati nechaga teng bo'ladi?",
+      "code": "let s = 0;\nfor (let i = 1; i <= 5; i++) {\n  s = s + i;\n}",
+      "language": "javascript",
+      "options": [
+        "20",
+        "15",
+        "10",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-algo-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "A = rost (true), B = yolg'on (false). (A VA B) YOKI (EMAS B) ifodasining qiymati qanday?",
+      "options": [
+        "Aniqlab bo'lmaydi",
+        "yolg'on (false)",
+        "Xatolik",
+        "rost (true)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-algo-09",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Ikkilik sanoq sistemasidagi 1011 soni o'nlik sistemada nechaga teng?",
+      "options": [
+        "13",
+        "1011",
+        "11",
+        "9"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-10",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "O'nlik sistemadagi 10 soni ikkilik sistemada qanday yoziladi?",
+      "options": [
+        "1010",
+        "1001",
+        "1100",
+        "0110"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-algo-11",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Ikki o'zgaruvchi (a va b) qiymatini yordamchi t o'zgaruvchi orqali almashtirishning to'g'ri tartibi qaysi?",
+      "options": [
+        "a = t; t = b; b = a;",
+        "t = a; b = t; a = b;",
+        "t = a; a = b; b = t;",
+        "a = b; b = a;"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-12",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Sikl necha marta bajariladi?",
+      "code": "for (let i = 0; i < 10; i += 3) {\n  console.log(i);\n}",
+      "language": "javascript",
+      "options": [
+        "3",
+        "4",
+        "10",
+        "9"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-algo-13",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Ichma-ich sikllar natijasida count qiymati nechaga teng bo'ladi?",
+      "code": "let count = 0;\nfor (let i = 0; i < 3; i++) {\n  for (let j = 0; j < 4; j++) {\n    count++;\n  }\n}",
+      "language": "javascript",
+      "options": [
+        "4",
+        "7",
+        "3",
+        "12"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-algo-14",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Algoritmlar va mantiq",
+      "text": "Massivdagi eng katta sonni topish algoritmida max o'zgaruvchisiga boshlang'ich qiymat sifatida nima berish eng to'g'ri?",
+      "options": [
+        "Massiv uzunligi",
+        "Har doim 100",
+        "Massivning birinchi elementi",
+        "Har doim 0"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-15",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Algoritmlar va mantiq",
+      "text": "5 ta stanok 5 daqiqada 5 ta detal yasaydi. 100 ta stanok 100 ta detalni necha daqiqada yasaydi?",
+      "options": [
+        "100 daqiqada",
+        "20 daqiqada",
+        "5 daqiqada",
+        "1 daqiqada"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-algo-16",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Algoritmlar va mantiq",
+      "text": "[5, 3, 8, 1] massiviga pufakcha saralash (bubble sort) usulining BIRINCHI to'liq o'tishidan keyin massiv qanday ko'rinishda bo'ladi?",
+      "options": [
+        "[1, 3, 5, 8]",
+        "[3, 5, 1, 8]",
+        "[3, 1, 5, 8]",
+        "[5, 3, 1, 8]"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-algo-17",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Algoritmlar va mantiq",
+      "text": "1 dan 100 gacha saralangan sonlar ichidan bitta sonni ikkilik qidiruv (binary search) bilan topish uchun eng ko'pi bilan nechta tekshiruv kerak?",
+      "options": [
+        "7",
+        "50",
+        "100",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-js-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "JavaScript",
+      "text": "Qiymatini keyin o'zgartirib bo'lmaydigan o'zgaruvchi JavaScriptda qaysi kalit so'z bilan e'lon qilinadi?",
+      "options": [
+        "var",
+        "const",
+        "static",
+        "let"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-js-02",
+      "type": "code",
+      "difficulty": 1,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "console.log(typeof \"5\");",
+      "language": "javascript",
+      "options": [
+        "\"text\"",
+        "\"number\"",
+        "\"string\"",
+        "\"char\""
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-js-03",
+      "type": "code",
+      "difficulty": 1,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "const arr = [10, 20, 30];\nconsole.log(arr.length);",
+      "language": "javascript",
+      "options": [
+        "3",
+        "undefined",
+        "2",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-js-04",
+      "type": "code",
+      "difficulty": 1,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "function f(a, b) {\n  return a * b;\n}\nconsole.log(f(3, 4));",
+      "language": "javascript",
+      "options": [
+        "12",
+        "34",
+        "7",
+        "undefined"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-js-05",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "console.log(\"5\" + 3);",
+      "language": "javascript",
+      "options": [
+        "Xatolik",
+        "\"53\"",
+        "2",
+        "8"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-js-06",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "console.log(\"5\" - 3);",
+      "language": "javascript",
+      "options": [
+        "NaN",
+        "\"53\"",
+        "2",
+        "\"2\""
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-js-07",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "console.log(5 === \"5\");",
+      "language": "javascript",
+      "options": [
+        "true",
+        "undefined",
+        "Xatolik",
+        "false"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-js-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Quyidagilardan qaysi biri JavaScriptda primitiv (oddiy) tur EMAS?",
+      "options": [
+        "number",
+        "string",
+        "boolean",
+        "array (massiv)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-js-09",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "O'zgaruvchi e'lon qilingan, lekin unga hali qiymat berilmagan bo'lsa, uning qiymati nima bo'ladi?",
+      "options": [
+        "\"\" (bo'sh satr)",
+        "null",
+        "0",
+        "undefined"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-js-10",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Konsolga nima chiqadi?",
+      "code": "for (let i = 1; i <= 3; i++) {\n  console.log(i * i);\n}",
+      "language": "javascript",
+      "options": [
+        "1 4 9 16",
+        "1 4 9",
+        "1 2 3",
+        "2 4 6"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-js-11",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "const nums = [1, 2, 3, 4];\nconsole.log(nums.filter(n => n % 2 === 0));",
+      "language": "javascript",
+      "options": [
+        "[1, 2, 3, 4]",
+        "true",
+        "[1, 3]",
+        "[2, 4]"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-js-12",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "JavaScript",
+      "text": "Funksiyaga uzatiladigan qiymatlar (masalan, f(3, 4) dagi 3 va 4) qanday ataladi?",
+      "options": [
+        "Argumentlar",
+        "Operatorlar",
+        "O'zgaruvchilar turi",
+        "Kalit so'zlar"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-js-13",
+      "type": "code",
+      "difficulty": 3,
+      "topic": "JavaScript",
+      "text": "Natija nima bo'ladi?",
+      "code": "console.log(typeof null);",
+      "language": "javascript",
+      "options": [
+        "\"null\"",
+        "\"number\"",
+        "\"undefined\"",
+        "\"object\""
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-js-14",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "JavaScript",
+      "text": "Quyidagi qiymatlardan qaysi biri if shartida yolg'on (false) deb qabul qilinadi?",
+      "options": [
+        "\"0\"",
+        "\"false\"",
+        "0",
+        "[]"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-js-15",
+      "type": "code",
+      "difficulty": 3,
+      "topic": "JavaScript",
+      "text": "Konsolga nima chiqadi?",
+      "code": "let x = 10;\n{\n  let x = 5;\n}\nconsole.log(x);",
+      "language": "javascript",
+      "options": [
+        "undefined",
+        "Xatolik",
+        "10",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-html-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "HTML",
+      "text": "Eng katta (birinchi darajali) sarlavha qaysi teg bilan yoziladi?",
+      "options": [
+        "<title>",
+        "<h1>",
+        "<head>",
+        "<h6>"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-html-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "HTML",
+      "text": "Boshqa sahifaga havola (link) qaysi teg bilan yaratiladi?",
+      "options": [
+        "<href>",
+        "<link>",
+        "<a>",
+        "<url>"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-html-03",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "HTML",
+      "text": "<img> tegida rasm faylining manzili qaysi atributda ko'rsatiladi?",
+      "options": [
+        "src",
+        "link",
+        "href",
+        "alt"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-html-04",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "HTML",
+      "text": "Rasm yuklanmasa uning o'rnida ko'rinadigan va ekrandan o'qish dasturlari uchun kerak bo'ladigan atribut qaysi?",
+      "options": [
+        "src",
+        "title",
+        "name",
+        "alt"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-html-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "HTML",
+      "text": "Raqamlangan (tartiblangan) ro'yxat qaysi teg bilan yaratiladi?",
+      "options": [
+        "<ol>",
+        "<dl>",
+        "<li>",
+        "<ul>"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-html-06",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "HTML",
+      "text": "Jadvalda bitta qator qaysi teg bilan yoziladi?",
+      "options": [
+        "<row>",
+        "<th>",
+        "<td>",
+        "<tr>"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-html-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "HTML",
+      "text": "Saytning navigatsiya menyusi uchun mo'ljallangan semantik teg qaysi?",
+      "options": [
+        "<div>",
+        "<nav>",
+        "<menu-bar>",
+        "<section>"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-html-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "HTML",
+      "text": "Foydalanuvchi to'g'ri formatdagi elektron pochta kiritishini brauzer o'zi tekshirishi uchun qaysi maydon ishlatiladi?",
+      "options": [
+        "<input type=\"mail\">",
+        "<input type=\"text\">",
+        "<email>",
+        "<input type=\"email\">"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-css-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "CSS va SCSS",
+      "text": "Matn rangini o'zgartiradigan CSS xususiyati qaysi?",
+      "options": [
+        "background",
+        "color",
+        "font-color",
+        "text-color"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-css-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "CSS va SCSS",
+      "text": ".box selektori qaysi elementlarni tanlaydi?",
+      "options": [
+        "id=\"box\" bo'lgan elementni",
+        "Barcha <box> teglarini",
+        "Sahifadagi birinchi elementni",
+        "class=\"box\" bo'lgan elementlarni"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-css-03",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "CSS va SCSS",
+      "text": "Flex konteynerdagi elementlarni asosiy o'q bo'ylab (odatda gorizontal) markazga joylashtiradigan xususiyat qaysi?",
+      "options": [
+        "align-items: center;",
+        "margin: center;",
+        "text-align: center;",
+        "justify-content: center;"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-css-04",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "CSS va SCSS",
+      "text": "Bu qoida qachon ishlaydi?",
+      "code": "@media (max-width: 768px) {\n  .menu { display: none; }\n}",
+      "language": "css",
+      "options": [
+        "Faqat telefon gorizontal holatda bo'lganda",
+        "Ekran kengligi 768px yoki undan kichik bo'lganda",
+        "Har doim",
+        "Ekran kengligi 768px dan katta bo'lganda"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-css-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "CSS va SCSS",
+      "text": "SCSS da o'zgaruvchi qanday e'lon qilinadi?",
+      "options": [
+        "$primary: #53BC00;",
+        "--primary = #53BC00;",
+        "var primary: #53BC00;",
+        "@primary: #53BC00;"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-css-06",
+      "type": "code",
+      "difficulty": 2,
+      "topic": "CSS va SCSS",
+      "text": "Bu SCSS kodi qanday CSS ga aylanadi?",
+      "code": ".card {\n  .title {\n    color: red;\n  }\n}",
+      "language": "scss",
+      "options": [
+        ".title .card { color: red; }",
+        ".card .title { color: red; }",
+        ".card.title { color: red; }",
+        ".card, .title { color: red; }"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "pr-css-07",
+      "type": "code",
+      "difficulty": 3,
+      "topic": "CSS va SCSS",
+      "text": "Bu SCSS kodi qanday CSS ga aylanadi?",
+      "code": ".btn {\n  &:hover {\n    color: blue;\n  }\n}",
+      "language": "scss",
+      "options": [
+        ".btn:hover { color: blue; }",
+        ".btn .hover { color: blue; }",
+        ".btn &:hover { color: blue; }",
+        ".btn :hover { color: blue; }"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "pr-css-08",
+      "type": "code",
+      "difficulty": 3,
+      "topic": "CSS va SCSS",
+      "text": "Elementning sahifadagi umumiy kengligi necha piksel bo'ladi? (box-sizing standart holatda: content-box)",
+      "code": ".box {\n  width: 200px;\n  padding: 10px;\n  border: 2px solid black;\n}",
+      "language": "css",
+      "options": [
+        "220px",
+        "200px",
+        "224px",
+        "212px"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "pr-css-09",
+      "type": "code",
+      "difficulty": 3,
+      "topic": "CSS va SCSS",
+      "text": "<p id=\"title\" class=\"title\"> elementiga uchala qoida ham tegishli. Matn qaysi rangda bo'ladi?",
+      "code": "p { color: red; }\n.title { color: blue; }\n#title { color: green; }",
+      "language": "css",
+      "options": [
+        "Brauzerning standart rangida",
+        "red",
+        "blue",
+        "green"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "pr-css-10",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "CSS va SCSS",
+      "text": "position: absolute; berilgan element nimaga nisbatan joylashadi?",
+      "options": [
+        "position xususiyati static bo'lmagan eng yaqin ota elementga nisbatan",
+        "Har doim o'zidan oldingi elementga nisbatan",
+        "Sahifaning eng pastki qismiga nisbatan",
+        "Har doim brauzer oynasiga nisbatan"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "sample-cyber-001",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Parollar",
+      "text": "Qaysi parol eng ishonchli?",
+      "options": [
+        "123456",
+        "qwerty2024",
+        "Toshkent",
+        "r7#Lq!2vX9@m"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "sample-cyber-002",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Ijtimoiy muhandislik",
+      "text": "Bankdan kelgandek koʻrinadigan xatda havolani bosib, karta maʼlumotlarini kiritish soʻralmoqda. Bu nima?",
+      "options": [
+        "Spam reklama",
+        "Fishing (phishing)",
+        "Tizim yangilanishi",
+        "Antivirus ogohlantirishi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-cyber-003",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Tarmoq",
+      "text": "Sayt manzili https bilan boshlanishi nimani bildiradi?",
+      "options": [
+        "Sayt mutlaqo xavfsiz",
+        "Ulanish shifrlangan",
+        "Sayt davlatga tegishli",
+        "Sayt tez ishlaydi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-cyber-004",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Parollar",
+      "text": "Ikki bosqichli autentifikatsiya (2FA) nima uchun kerak?",
+      "options": [
+        "Parolni eslab qolishni osonlashtiradi",
+        "Parol oʻgʻirlansa ham akkauntni qoʻshimcha himoya qiladi",
+        "Internet tezligini oshiradi",
+        "Viruslarni oʻchiradi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-cyber-005",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Tarmoq",
+      "text": "Ochiq (parolsiz) Wi‑Fi tarmogʻida qaysi harakat eng xavfli?",
+      "options": [
+        "Yangiliklarni oʻqish",
+        "Ob-havoni koʻrish",
+        "Internet-bankka kirish",
+        "Musiqa tinglash"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-cyber-006",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Ijtimoiy muhandislik",
+      "text": "Notanish odam oʻzini IT boʻlimi xodimi deb tanishtirib, parolingizni soʻramoqda. Toʻgʻri harakat qaysi?",
+      "options": [
+        "Parolni aytish",
+        "Parolning yarmini aytish",
+        "Rad etish va rasmiy kanal orqali tekshirish",
+        "Parolni SMS orqali yuborish"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-cyber-007",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Kriptografiya",
+      "text": "Xeshlash (hashing) shifrlashdan nimasi bilan farq qiladi?",
+      "options": [
+        "Xeshdan asl maʼlumotni qayta tiklab boʻlmaydi",
+        "Xesh har safar boshqacha chiqadi",
+        "Xesh faqat rasmlar uchun ishlatiladi",
+        "Xeshlash ikki kalit talab qiladi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-cyber-008",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Tarmoq",
+      "text": "SQL-inʼeksiya hujumi qaysi zaiflikdan foydalanadi?",
+      "options": [
+        "Foydalanuvchi kiritgan maʼlumot tekshirilmasdan soʻrovga qoʻshilishi",
+        "Kuchsiz Wi‑Fi signali",
+        "Eskirgan monitor",
+        "Brauzer tarixining tozalanmagani"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-cyber-009",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Kriptografiya",
+      "text": "Asimmetrik shifrlashda ochiq kalit bilan shifrlangan xabarni kim ocha oladi?",
+      "options": [
+        "Ochiq kalitga ega boʻlgan har kim",
+        "Yopiq (shaxsiy) kalit egasi",
+        "Server administratori",
+        "Hech kim"
+      ],
+      "answer": 1
+    }
+  ]
+}

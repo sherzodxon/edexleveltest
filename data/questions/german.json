@@ -1,0 +1,122 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "sample-de-001",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Ich ___ aus Usbekistan.",
+      "options": [
+        "komme",
+        "kommst",
+        "kommt",
+        "kommen"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-de-002",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Das ist ___ Buch.",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "den"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-de-003",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Wie ___ du?",
+      "options": [
+        "heiße",
+        "heißt",
+        "heißen",
+        "heiß"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-de-004",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Welches Wort passt nicht?",
+      "options": [
+        "Montag",
+        "Dienstag",
+        "Januar",
+        "Freitag"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-de-005",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Gestern ___ ich lange gearbeitet.",
+      "options": [
+        "habe",
+        "bin",
+        "hatte",
+        "war"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-de-006",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Ich bleibe heute zu Hause, ___ ich krank bin.",
+      "options": [
+        "weil",
+        "denn",
+        "aber",
+        "oder"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-de-007",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Ich gehe jetzt ___ Supermarkt.",
+      "options": [
+        "in den",
+        "in die",
+        "im",
+        "ins"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-de-008",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Wenn ich mehr Zeit ___, würde ich mehr reisen.",
+      "options": [
+        "habe",
+        "hätte",
+        "hatte",
+        "haben"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-de-009",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Das ist der Mann, ___ ich gestern geholfen habe.",
+      "options": [
+        "der",
+        "den",
+        "dem",
+        "dessen"
+      ],
+      "answer": 2
+    }
+  ]
+}

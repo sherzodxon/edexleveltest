@@ -1,0 +1,122 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "sample-uz-001",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Qaysi soʻz ot soʻz turkumiga kiradi?",
+      "options": [
+        "kitob",
+        "chiroyli",
+        "yugurmoq",
+        "tez"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-uz-002",
+      "type": "single",
+      "difficulty": 1,
+      "text": "“Kitob” soʻzining koʻplik shakli qaysi?",
+      "options": [
+        "kitobi",
+        "kitoblar",
+        "kitobda",
+        "kitobni"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-uz-003",
+      "type": "single",
+      "difficulty": 1,
+      "text": "Qaysi qatorda sinonimlar berilgan?",
+      "options": [
+        "katta — kichik",
+        "chiroyli — goʻzal",
+        "oq — qora",
+        "issiq — sovuq"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-uz-004",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Qaysi soʻz toʻgʻri yozilgan?",
+      "options": [
+        "kitobxona",
+        "kitopxona",
+        "kitobhona",
+        "kitobxonna"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sample-uz-005",
+      "type": "single",
+      "difficulty": 2,
+      "text": "“Men kecha kitob oʻqidim” gapida kesim qaysi?",
+      "options": [
+        "Men",
+        "kecha",
+        "kitob",
+        "oʻqidim"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "sample-uz-006",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Qaysi qoʻshimcha joʻnalish kelishigini bildiradi?",
+      "options": [
+        "-ning",
+        "-ni",
+        "-ga",
+        "-da"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "sample-uz-007",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Qaysi gapda tinish belgisi toʻgʻri qoʻyilgan?",
+      "options": [
+        "Bugun havo, issiq.",
+        "Bugun havo issiq.",
+        "Bugun, havo issiq!",
+        "Bugun havo issiq,"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-uz-008",
+      "type": "single",
+      "difficulty": 3,
+      "text": "“Koʻz yummoq” iborasi qaysi maʼnoda keladi?",
+      "options": [
+        "uxlamoq",
+        "eʼtibor bermaslik",
+        "koʻrmoq",
+        "yigʻlamoq"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "sample-uz-009",
+      "type": "single",
+      "difficulty": 3,
+      "text": "“Alpomish” asari qaysi janrga mansub?",
+      "options": [
+        "qissa",
+        "xalq dostoni",
+        "roman",
+        "hikoya"
+      ],
+      "answer": 1
+    }
+  ]
+}

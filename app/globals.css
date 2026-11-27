@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* Design tokens. Brand green #53BC00 = brand-500. */
+@theme {
+  --color-brand-50: #f2fbe8;
+  --color-brand-100: #e1f6cc;
+  --color-brand-200: #c5ec9e;
+  --color-brand-300: #a0de63;
+  --color-brand-400: #77cd2b;
+  --color-brand-500: #53bc00;
+  /* 600+ carry white text: 3.7:1, AA only for large text, so buttons use 20px bold; 500 is accent only */
+  --color-brand-600: #429800;
+  --color-brand-700: #337500;
+  --color-brand-800: #285b04;
+  --color-brand-900: #1f4706;
+  --color-brand-950: #0f2603;
+
+  /* Deep green-leaning ink for text and dark surfaces */
+  --color-ink: #0f1a0a;
+  --color-ink-soft: #2b3626;
+  --color-ink-muted: #5f6858;
+
+  /* Warm neutrals */
+  --color-sand-50: #fbfaf7;
+  --color-sand-100: #f5f3ee;
+  --color-sand-200: #e9e6df;
+  --color-sand-300: #d7d3c9;
+  --color-sand-400: #aba69b;
+  --color-sand-500: #716c62; /* >= 4.5:1 on white */
+  --color-sand-600: #5e5a52;
+  --color-sand-700: #46433d;
+  --color-sand-800: #2f2d29;
+  --color-sand-900: #1d1c19;
+
+  /* Used sparingly: time warnings only */
+  --color-alert-50: #fdf3f1;
+  --color-alert-500: #c8412c;
+  --color-alert-600: #a83422;
+
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: var(--font-plex-arabic), var(--font-onest), sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius-card: 1.25rem;
+}
+
+:root {
+  color-scheme: light;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--color-sand-50);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  /* Kiosk tablet: no text selection, no copy callout, no double-tap zoom */
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+  text-rendering: optimizeLegibility;
+}
+
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+img,
+svg {
+  -webkit-user-drag: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Shiki output: keep our surface, drop its background. */
+.code-block pre {
+  background: transparent !important;
+  margin: 0;
+}
+.code-block code {
+  font-family: var(--font-mono);
+}
+.katex {
+  font-size: 1.08em;
+}
+
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  html,
+  body {
+    height: auto;
+    background: #fff;
+    font-size: 12px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

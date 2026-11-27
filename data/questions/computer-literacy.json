@@ -1,0 +1,705 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "id": "cl-excel-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Excel",
+      "text": "Katakda son o'rniga ##### belgilari chiqdi. Buning sababi nima?",
+      "options": [
+        "Ustun kengligi sonni ko'rsatishga yetmayapti",
+        "Formulada xato bor",
+        "Son manfiy",
+        "Katak himoyalangan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-excel-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Excel",
+      "text": "Bir nechta katakni bitta katakka birlashtirib, matnni o'rtaga joylashtiradigan buyruq qaysi?",
+      "options": [
+        "Перенос текста",
+        "Выровнять по центру",
+        "Объединить и поместить в центре",
+        "Автоподбор ширины столбца"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-excel-03",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "A1, B1, C1 kataklarida mos ravishda «Hisobot», «2026», «Yanvar» yozilgan. Uchalasi birlashtirilsa, birlashgan katakda nima qoladi?",
+      "options": [
+        "Katak bo'sh qoladi",
+        "Yanvar",
+        "Hisobot 2026 Yanvar",
+        "Hisobot"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-excel-04",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Excel",
+      "text": "B2:B6 kataklarida 12, 7, 20, 5, 16 sonlari bor. =МИН(B2:B6) formulasi natijasi nima?",
+      "options": [
+        "5",
+        "20",
+        "7",
+        "12"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-excel-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "B2:B6 kataklarida 12, 7, 20, 5, 16 sonlari bor. =СРЗНАЧ(B2:B6) formulasi natijasi nima?",
+      "options": [
+        "15",
+        "20",
+        "12",
+        "60"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-excel-06",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Excel",
+      "text": "0,25 sonini 25% ko'rinishida chiqarish uchun «Число» bo'limidan qaysi format tanlanadi?",
+      "options": [
+        "Денежный",
+        "Дробный",
+        "Процентный",
+        "Текстовый"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-excel-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "«Формат ячеек» oynasini tezkor ochadigan tugmalar birikmasi qaysi?",
+      "options": [
+        "Ctrl+S",
+        "Ctrl+1",
+        "Ctrl+P",
+        "Ctrl+F"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-excel-08",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Excel",
+      "text": "D1 katakda dollar kursi (12 500 so'm), B2 katakda mahsulot narxi dollarda. So'mdagi narxni qaysi formula to'g'ri hisoblaydi?",
+      "options": [
+        "=B2+$D$1",
+        "=B2*$D$1",
+        "=B2/$D$1",
+        "=D1/B2"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-excel-09",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "C2 katakda =A2/B2 formulasi bor, B2 katak esa bo'sh (yoki 0). C2 da qaysi xatolik chiqadi?",
+      "options": [
+        "#ИМЯ?",
+        "#ДЕЛ/0!",
+        "#Н/Д",
+        "#ССЫЛКА!"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-excel-10",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "O'quvchi =СРЗНАЧЧ(B2:B6) deb yozdi va xatolik chiqdi. Qaysi xatolik chiqqan va nima uchun?",
+      "options": [
+        "#ЗНАЧ! — diapazon noto'g'ri",
+        "#ИМЯ? — funksiya nomi xato yozilgan",
+        "#ССЫЛКА! — katak o'chirilgan",
+        "#ДЕЛ/0! — diapazon bo'sh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-excel-11",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Excel",
+      "text": "A1 katakda 10 soni, B1 katakda «besh» so'zi yozilgan. =A1+B1 formulasi qanday natija beradi?",
+      "options": [
+        "#ИМЯ?",
+        "10",
+        "#ЗНАЧ!",
+        "15"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-excel-12",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Excel",
+      "text": "Jadval: A2:A6 da oylar (Yanvar, Fevral, Mart, Aprel, May), B2:B6 da foyda (300, 450, 820, 610, 540). =ИНДЕКС(A2:A6;ПОИСКПОЗ(МАКС(B2:B6);B2:B6;0)) formulasi natijasi nima?",
+      "options": [
+        "820",
+        "Mart",
+        "Aprel",
+        "3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-word-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Word",
+      "text": "Belgilangan matnni qalin (полужирный) qilish uchun qaysi tugmalar birikmasi bosiladi?",
+      "options": [
+        "Ctrl+U",
+        "Ctrl+I",
+        "Ctrl+K",
+        "Ctrl+B"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-word-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Word",
+      "text": "Hujjatga jadval qo'shish buyrug'i Wordning qaysi yorlig'ida joylashgan?",
+      "options": [
+        "Рецензирование",
+        "Вставка",
+        "Рассылки",
+        "Главная"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-word-03",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Word",
+      "text": "Matndagi so'z tagida qizil to'lqinli chiziq paydo bo'ldi. Bu nimani bildiradi?",
+      "options": [
+        "Kompyuterda bunday shrift o'rnatilmagan",
+        "So'z imlo lug'atida topilmadi (imlo xatosi bo'lishi mumkin)",
+        "Matn o'chirish uchun belgilangan",
+        "Matn giperhavolaga aylangan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-word-04",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Sahifa yo'nalishini albom (gorizontal) holatga o'tkazish uchun qaysi yo'l to'g'ri?",
+      "options": [
+        "Главная → Шрифт → Альбомная",
+        "Вставка → Таблица → Альбомная",
+        "Макет → Ориентация → Альбомная",
+        "Вид → Масштаб → Альбомная"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-word-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Hujjatning har bir sahifasi tepasida takrorlanadigan matn (masalan, maktab nomi) qanday qo'shiladi?",
+      "options": [
+        "Вставка → Закладка",
+        "Ссылки → Вставить сноску",
+        "Вставка → Верхний колонтитул",
+        "Ссылки → Оглавление"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-word-06",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Sahifalarni raqamlash buyrug'i qayerda joylashgan?",
+      "options": [
+        "Вставка → Номер страницы",
+        "Главная → Стили",
+        "Макет → Поля",
+        "Рецензирование → Создать примечание"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-word-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Matnni keyingi sahifadan boshlashning to'g'ri usuli qaysi?",
+      "options": [
+        "Probel tugmasini ko'p marta bosish",
+        "Shift+Enter bosish",
+        "Enter tugmasini sahifa tugaguncha bosish",
+        "Разрыв страницы qo'yish (Ctrl+Enter)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-word-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Abzasdagi qatorlar orasidagi masofani 1,5 qilish uchun qaysi buyruqdan foydalaniladi?",
+      "options": [
+        "Файл → Печать",
+        "Вставка → Символ",
+        "Главная → Абзац → Междустрочный интервал",
+        "Вид → Линейка"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-word-09",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Word",
+      "text": "Hujjatdagi bir so'zni barcha joyda boshqa so'zga birdaniga almashtiradigan oyna qaysi tugmalar bilan ochiladi?",
+      "options": [
+        "Ctrl+P",
+        "Ctrl+H (Найти и заменить)",
+        "Ctrl+E",
+        "Ctrl+N"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-word-10",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Word",
+      "text": "Oxirgi bajarilgan amalni bekor qilish uchun qaysi tugmalar birikmasi bosiladi?",
+      "options": [
+        "Ctrl+S",
+        "Ctrl+X",
+        "Ctrl+Z",
+        "Ctrl+Y"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-word-11",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Word",
+      "text": "Wordda mundarija (Оглавление) avtomatik yaratilishi uchun sarlavhalarga nima qo'llanishi kerak?",
+      "options": [
+        "Полужирный shrift va katta o'lcham",
+        "«Заголовок 1», «Заголовок 2» uslublari (стили)",
+        "Выравнивание по центру",
+        "Har bir sarlavhadan oldin Разрыв страницы"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-word-12",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Word",
+      "text": "Hujjatga kiritilgan har bir o'zgarish (qo'shilgan va o'chirilgan matn) belgilanib borishi uchun qaysi rejim yoqiladi?",
+      "options": [
+        "Файл → Защитить документ",
+        "Рецензирование → Исправления",
+        "Вид → Режим чтения",
+        "Главная → Очистить формат"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-win-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Windows",
+      "text": "Windowsda o'chirilgan fayl odatda avval qayerga tushadi?",
+      "options": [
+        "Рабочий стол",
+        "Корзина",
+        "Документы",
+        "Загрузки"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-win-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Windows",
+      "text": "Проводник (fayllar boshqaruvchisi) oynasini tez ochadigan tugmalar birikmasi qaysi?",
+      "options": [
+        "Win+R",
+        "Win+E",
+        "Win+L",
+        "Win+D"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-win-03",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Windows",
+      "text": "Ochiq oynalar (dasturlar) orasida tez almashish uchun qaysi tugmalar ishlatiladi?",
+      "options": [
+        "Alt+Tab",
+        "Alt+Shift",
+        "Shift+Tab",
+        "Ctrl+Space"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-win-04",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Windows",
+      "text": "Faylni «Корзина»ga tushirmasdan butunlay o'chirish uchun qaysi tugmalar bosiladi?",
+      "options": [
+        "Ctrl+Delete",
+        "Shift+Delete",
+        "Win+Delete",
+        "Alt+Delete"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-win-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Windows",
+      "text": "Kompyuterdan bir daqiqaga uzoqlashyapsiz. Ekranni tez qulflash uchun qaysi tugmalar bosiladi?",
+      "options": [
+        "Win+E",
+        "Alt+F4",
+        "Win+D",
+        "Win+L"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-win-06",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Windows",
+      "text": "Dastur qotib qoldi. Диспетчер задач oynasini to'g'ridan-to'g'ri ochadigan tugmalar birikmasi qaysi?",
+      "options": [
+        "Ctrl+Shift+N",
+        "Ctrl+Shift+Esc",
+        "Win+Tab",
+        "Ctrl+Alt+T"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-win-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Windows",
+      "text": "Ekranning bir qismini rasmga olish (skrinshot) vositasini ochadigan tugmalar birikmasi qaysi?",
+      "options": [
+        "Win+Shift+M",
+        "Alt+PrtSc+L",
+        "Ctrl+Shift+P",
+        "Win+Shift+S"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-win-08",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Windows",
+      "text": "Windows yangilanishlarini tekshirish va o'rnatish qayerda amalga oshiriladi?",
+      "options": [
+        "Корзина → Восстановить",
+        "Панель управления → Шрифты",
+        "Параметры → Центр обновления Windows",
+        "Проводник → Этот компьютер"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-win-09",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Windows",
+      "text": "Fayllar nomida kengaytma (.docx, .exe) ko'rinmayapti. Ularni ko'rsatish uchun nima qilinadi?",
+      "options": [
+        "Параметры → Экран bo'limida o'lcham kattalashtiriladi",
+        "Fayl nomi o'zgartirilib, kengaytma qo'lda yoziladi",
+        "Корзина tozalanadi",
+        "Проводник → Вид bo'limida «Расширения имён файлов» belgilanadi"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-win-10",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Windows",
+      "text": "Zamonaviy Windows o'rnatilgan tizim diskida (C:) odatda qaysi fayl tizimi ishlatiladi?",
+      "options": [
+        "NTFS",
+        "FAT12",
+        "ext4",
+        "APFS"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-hw-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Quyidagilardan qaysi biri ma'lumot KIRITISH qurilmasi?",
+      "options": [
+        "Printer",
+        "Monitor",
+        "Karnay",
+        "Klaviatura"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-hw-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Quyidagilardan qaysi biri ma'lumot CHIQARISH qurilmasi?",
+      "options": [
+        "Sichqoncha",
+        "Mikrofon",
+        "Skaner",
+        "Printer"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-hw-03",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Protsessor (CPU) kompyuterda qanday vazifani bajaradi?",
+      "options": [
+        "Tasvirni ekranga chiqaradi",
+        "Buyruqlarni bajaradi va ma'lumotlarni qayta ishlaydi",
+        "Kompyuterni elektr bilan ta'minlaydi",
+        "Ma'lumotlarni doimiy saqlaydi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-hw-04",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Kompyuter qurilmalari",
+      "text": "1 GB necha MB ga teng?",
+      "options": [
+        "512 MB",
+        "1024 MB",
+        "100 MB",
+        "1000 KB"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-hw-05",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Kompyuter o'chirilganda tezkor xotiradagi (RAM) ma'lumotlar bilan nima bo'ladi?",
+      "options": [
+        "Qattiq diskka avtomatik ko'chadi",
+        "Protsessorga yoziladi",
+        "O'chib ketadi",
+        "O'zgarmay saqlanib qoladi"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-hw-06",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Protsessor, xotira, videokarta va boshqa qurilmalar ulanadigan asosiy plata qanday ataladi?",
+      "options": [
+        "Quvvat bloki (блок питания)",
+        "Videokarta",
+        "Kuler",
+        "Ona plata (материнская плата)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-hw-07",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Kompyuter qurilmalari",
+      "text": "SSD diskning HDD diskka nisbatan asosiy afzalligi nimada?",
+      "options": [
+        "Elektr tokisiz ishlay oladi",
+        "Faqat Windows bilan ishlaydi",
+        "Ancha tez ishlaydi va harakatlanuvchi qismlari yo'q",
+        "Har doim hajmi kattaroq bo'ladi"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-hw-08",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Kompyuter qurilmalari",
+      "text": "Kompyuter yoqilganda uskunalarni tekshirib, operatsion tizimni yuklashni boshlab beradigan dastur qaysi?",
+      "options": [
+        "Диспетчер задач",
+        "Проводник",
+        "BIOS / UEFI",
+        "Антивирус"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-drv-01",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Drayverlar",
+      "text": "Drayver nima?",
+      "options": [
+        "Internet brauzeri turi",
+        "Operatsion tizimga muayyan qurilma bilan ishlash imkonini beruvchi dastur",
+        "Kompyuterni viruslardan himoyalovchi dastur",
+        "Kompyuter ichidagi qurilma (detal)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-drv-02",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Drayverlar",
+      "text": "Yangi printer uchun drayverni qayerdan yuklab olish eng xavfsiz?",
+      "options": [
+        "Noma'lum forumdagi arxivdan",
+        "Reklama bannerdagi havoladan",
+        "Ishlab chiqaruvchining rasmiy saytidan yoki Windows Update orqali",
+        "Do'stingiz yuborgan .exe fayldan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-drv-03",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Drayverlar",
+      "text": "Kompyuterga ulangan qurilmalar va ularning drayverlari qaysi oynada ko'riladi va yangilanadi?",
+      "options": [
+        "Проводник",
+        "Диспетчер задач",
+        "Диспетчер устройств",
+        "Корзина"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cl-drv-04",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Drayverlar",
+      "text": "Диспетчер устройств da qurilma yonida sariq undov belgisi (!) turibdi. Bu odatda nimani bildiradi?",
+      "options": [
+        "Qurilma eng yangi drayver bilan ishlayapti",
+        "Qurilmaning drayveri o'rnatilmagan yoki noto'g'ri ishlayapti",
+        "Qurilma virus bilan zararlangan",
+        "Qurilma o'chirib qo'yilgan va kerak emas"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-net-01",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Word",
+      "text": "Word hujjatining standart kengaytmasi qaysi?",
+      "options": [
+        ".docx",
+        ".exe",
+        ".pptx",
+        ".xlsx"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cl-net-02",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Internet va xavfsizlik",
+      "text": "Quyidagi parollardan qaysi biri eng ishonchli?",
+      "options": [
+        "12345678",
+        "qwerty",
+        "Sherzod2010",
+        "K7#mLp9!vQ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "cl-net-03",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Internet va xavfsizlik",
+      "text": "«Fishing» (phishing) nima?",
+      "options": [
+        "Kompyuterni tezlashtiruvchi dastur",
+        "Soxta xat yoki sayt orqali login va parolni o'g'irlashga urinish",
+        "Fayllarni arxivlash usuli",
+        "Wi-Fi tarmog'iga ulanish turi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cl-net-04",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Internet va xavfsizlik",
+      "text": "Sayt manzili https:// bilan boshlanishi nimani bildiradi?",
+      "options": [
+        "Sayt bilan ma'lumot almashinuvi shifrlangan",
+        "Saytda reklama yo'q",
+        "Sayt internetsiz ham ochiladi",
+        "Sayt albatta davlat sayti"
+      ],
+      "answer": 0
+    }
+  ]
+}

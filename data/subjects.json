@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english",
+    "name": {
+      "uz": "Ingliz tili",
+      "ru": "Английский язык",
+      "native": "English"
+    },
+    "mode": "LANGUAGE",
+    "dir": "ltr",
+    "group": "languages",
+    "questionCount": 50,
+    "timeMin": 50,
+    "bands": [
+      {
+        "code": "A1",
+        "label": "Beginner",
+        "min": 0
+      },
+      {
+        "code": "A2",
+        "label": "Elementary",
+        "min": 21
+      },
+      {
+        "code": "B1",
+        "label": "Intermediate",
+        "min": 41
+      },
+      {
+        "code": "B2",
+        "label": "Upper-Intermediate",
+        "min": 61
+      },
+      {
+        "code": "C1",
+        "label": "Advanced",
+        "min": 81
+      }
+    ]
+  },
+  {
+    "id": "russian",
+    "name": {
+      "uz": "Rus tili",
+      "ru": "Русский язык",
+      "native": "Русский язык"
+    },
+    "mode": "LANGUAGE",
+    "dir": "ltr",
+    "group": "languages",
+    "questionCount": 20,
+    "timeMin": 20,
+    "bands": [
+      {
+        "code": "A1",
+        "label": "Elementary",
+        "min": 0
+      },
+      {
+        "code": "A2",
+        "label": "Pre-Intermediate",
+        "min": 50
+      },
+      {
+        "code": "B1",
+        "label": "Intermediate",
+        "min": 80
+      }
+    ]
+  },
+  {
+    "id": "german",
+    "name": {
+      "uz": "Nemis tili",
+      "ru": "Немецкий язык",
+      "native": "Deutsch"
+    },
+    "mode": "LANGUAGE",
+    "dir": "ltr",
+    "group": "languages",
+    "questionCount": 40,
+    "timeMin": 40,
+    "bands": [
+      {
+        "code": "A1",
+        "label": "Beginner",
+        "min": 0
+      },
+      {
+        "code": "A2",
+        "label": "Elementary",
+        "min": 20
+      },
+      {
+        "code": "B1",
+        "label": "Intermediate",
+        "min": 40
+      },
+      {
+        "code": "B2",
+        "label": "Upper-Intermediate",
+        "min": 60
+      },
+      {
+        "code": "C1",
+        "label": "Advanced",
+        "min": 80
+      }
+    ]
+  },
+  {
+    "id": "arabic",
+    "name": {
+      "uz": "Arab tili",
+      "ru": "Арабский язык",
+      "native": "اللغة العربية"
+    },
+    "mode": "LANGUAGE",
+    "dir": "rtl",
+    "group": "languages",
+    "questionCount": 40,
+    "timeMin": 40,
+    "bands": [
+      {
+        "code": "A1",
+        "label": "Beginner",
+        "min": 0
+      },
+      {
+        "code": "A2",
+        "label": "Elementary",
+        "min": 20
+      },
+      {
+        "code": "B1",
+        "label": "Intermediate",
+        "min": 40
+      },
+      {
+        "code": "B2",
+        "label": "Upper-Intermediate",
+        "min": 60
+      },
+      {
+        "code": "C1",
+        "label": "Advanced",
+        "min": 80
+      }
+    ]
+  },
+  {
+    "id": "uzbek",
+    "name": {
+      "uz": "Ona tili",
+      "ru": "Родной язык"
+    },
+    "mode": "LANGUAGE",
+    "dir": "ltr",
+    "group": "languages",
+    "questionCount": 40,
+    "timeMin": 40,
+    "bands": [
+      {
+        "code": "BASIC",
+        "label": {
+          "uz": "Boshlangʻich",
+          "ru": "Начальный"
+        },
+        "min": 0
+      },
+      {
+        "code": "MID",
+        "label": {
+          "uz": "Oʻrta",
+          "ru": "Средний"
+        },
+        "min": 50
+      },
+      {
+        "code": "HIGH",
+        "label": {
+          "uz": "Yuqori",
+          "ru": "Высокий"
+        },
+        "min": 80
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "name": {
+      "uz": "Matematika",
+      "ru": "Математика"
+    },
+    "mode": "TECH",
+    "dir": "ltr",
+    "group": "technical",
+    "questionCount": 30,
+    "timeMin": 45,
+    "bands": [
+      {
+        "code": "LOW",
+        "label": {
+          "uz": "Past",
+          "ru": "Низкий"
+        },
+        "min": 0
+      },
+      {
+        "code": "MID",
+        "label": {
+          "uz": "Oʻrta",
+          "ru": "Средний"
+        },
+        "min": 40
+      },
+      {
+        "code": "HIGH",
+        "label": {
+          "uz": "Yuqori",
+          "ru": "Высокий"
+        },
+        "min": 70
+      }
+    ]
+  },
+  {
+    "id": "programming",
+    "name": {
+      "uz": "Dasturlash",
+      "ru": "Программирование"
+    },
+    "mode": "TECH",
+    "dir": "ltr",
+    "group": "technical",
+    "questionCount": 30,
+    "timeMin": 40,
+    "bands": [
+      {
+        "code": "LOW",
+        "label": {
+          "uz": "Past",
+          "ru": "Низкий"
+        },
+        "min": 0
+      },
+      {
+        "code": "MID",
+        "label": {
+          "uz": "Oʻrta",
+          "ru": "Средний"
+        },
+        "min": 40
+      },
+      {
+        "code": "HIGH",
+        "label": {
+          "uz": "Yuqori",
+          "ru": "Высокий"
+        },
+        "min": 70
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "name": {
+      "uz": "Kiberxavfsizlik",
+      "ru": "Кибербезопасность"
+    },
+    "mode": "TECH",
+    "dir": "ltr",
+    "group": "technical",
+    "questionCount": 30,
+    "timeMin": 30,
+    "bands": [
+      {
+        "code": "LOW",
+        "label": {
+          "uz": "Past",
+          "ru": "Низкий"
+        },
+        "min": 0
+      },
+      {
+        "code": "MID",
+        "label": {
+          "uz": "Oʻrta",
+          "ru": "Средний"
+        },
+        "min": 40
+      },
+      {
+        "code": "HIGH",
+        "label": {
+          "uz": "Yuqori",
+          "ru": "Высокий"
+        },
+        "min": 70
+      }
+    ]
+  },
+  {
+    "id": "computer-literacy",
+    "name": {
+      "uz": "Kompyuter savodxonligi",
+      "ru": "Компьютерная грамотность"
+    },
+    "mode": "TECH",
+    "dir": "ltr",
+    "group": "technical",
+    "questionCount": 30,
+    "timeMin": 30,
+    "bands": [
+      {
+        "code": "LOW",
+        "label": {
+          "uz": "Past",
+          "ru": "Низкий"
+        },
+        "min": 0
+      },
+      {
+        "code": "MID",
+        "label": {
+          "uz": "Oʻrta",
+          "ru": "Средний"
+        },
+        "min": 40
+      },
+      {
+        "code": "HIGH",
+        "label": {
+          "uz": "Yuqori",
+          "ru": "Высокий"
+        },
+        "min": 70
+      }
+    ]
+  }
+]

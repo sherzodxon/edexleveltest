@@ -1,0 +1,736 @@
+{
+  "passages": [
+    {
+      "id": "en-text-a",
+      "title": "Text A: A new class",
+      "text": "Mina is 19 and she studies English at a language centre. Her class starts at 9:00 every morning, but she usually arrives at 8:45 because she likes talking to her classmates before the lesson. There are twelve students in her group. Some students are from her city, but two students come from another country. Mina thinks English is difficult, but she enjoys it because the teacher uses games, pair work, and short videos. Next month, Mina wants to join a conversation club. She hopes it will help her speak more confidently."
+    },
+    {
+      "id": "en-text-b",
+      "title": "Text B: Working from home",
+      "text": "In recent years, many companies have allowed employees to work from home for part of the week. Supporters say that flexible working saves travel time, reduces stress, and helps people concentrate on tasks that require deep thinking. However, it is not perfect for everyone. Some employees miss face-to-face communication, and new workers may find it harder to learn from experienced colleagues. Successful remote work depends on clear expectations, reliable technology, and regular contact with the team. Companies that ignore these points often discover that productivity falls instead of rising."
+    },
+    {
+      "id": "en-text-c",
+      "title": "Text C: The value of mistakes",
+      "text": "People often try to avoid mistakes, especially when learning a language. Nevertheless, mistakes can be extremely useful. They show teachers what students have not understood, and they show learners what they need to practise. A student who never speaks because he is afraid of errors usually improves more slowly than a student who experiments with new words and structures. Of course, repeating the same mistake again and again is not helpful. The key is to notice the mistake, understand it, and then use the correct form in a new sentence."
+    }
+  ],
+  "questions": [
+    {
+      "id": "en-001",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "She ____ from Turkey.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-002",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "I ____ coffee every morning.",
+      "options": [
+        "drinks",
+        "drink",
+        "am drink",
+        "drinking"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-003",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "There ____ a book on the table.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-004",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "We ____ at home yesterday evening.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-005",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "What time ____ you usually get up?",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "have"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-006",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "He ____ tennis now.",
+      "options": [
+        "plays",
+        "is playing",
+        "play",
+        "played"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-007",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "They ____ to Samarkand last summer.",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-008",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "I have ____ apple and ____ sandwich.",
+      "options": [
+        "a / a",
+        "an / a",
+        "a / an",
+        "an / an"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-009",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Grammar",
+      "text": "This bag is ____ than that one.",
+      "options": [
+        "heavy",
+        "heavier",
+        "more heavy",
+        "heaviest"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-010",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "You ____ smoke in the classroom.",
+      "options": [
+        "must not",
+        "don't have",
+        "not must",
+        "couldn't"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-011",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "I ____ my homework yet.",
+      "options": [
+        "didn't finish",
+        "don't finish",
+        "haven't finished",
+        "am not finishing"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-012",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "She has lived here ____ 2020.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-013",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "If it rains, we ____ at home.",
+      "options": [
+        "stay",
+        "will stay",
+        "stayed",
+        "would stay"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-014",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "The email ____ yesterday.",
+      "options": [
+        "sent",
+        "is sent",
+        "was sent",
+        "has sent"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-015",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Grammar",
+      "text": "I enjoy ____ new people.",
+      "options": [
+        "meet",
+        "to meet",
+        "meeting",
+        "met"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-016",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Grammar",
+      "text": "She asked me where ____.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I live",
+        "I live?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-017",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Grammar",
+      "text": "By the time we arrived, the film ____.",
+      "options": [
+        "started",
+        "has started",
+        "had started",
+        "starts"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-018",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Grammar",
+      "text": "If I ____ more time, I would learn Japanese.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-019",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Grammar",
+      "text": "The man ____ car was stolen called the police.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-020",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Grammar",
+      "text": "Not only ____ late, but he also forgot the tickets.",
+      "options": [
+        "he was",
+        "was he",
+        "he is",
+        "is he"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-021",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "Choose the opposite of “big”.",
+      "options": [
+        "small",
+        "long",
+        "high",
+        "old"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-022",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "A place where you buy medicine is a ____.",
+      "options": [
+        "library",
+        "pharmacy",
+        "station",
+        "bank"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-023",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vocabulary",
+      "text": "“I am starving” means I am very ____.",
+      "options": [
+        "tired",
+        "angry",
+        "hungry",
+        "cold"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-024",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "Which word is a family member?",
+      "options": [
+        "cousin",
+        "kitchen",
+        "ticket",
+        "wallet"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-025",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "You use a ____ to take photos.",
+      "options": [
+        "keyboard",
+        "camera",
+        "fridge",
+        "spoon"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-026",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "A person who serves food in a restaurant is a ____.",
+      "options": [
+        "waiter",
+        "pilot",
+        "nurse",
+        "builder"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-027",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vocabulary",
+      "text": "“Cheap” means ____.",
+      "options": [
+        "not expensive",
+        "very old",
+        "not interesting",
+        "very difficult"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-028",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vocabulary",
+      "text": "If a train is “delayed”, it is ____.",
+      "options": [
+        "early",
+        "late",
+        "fast",
+        "full"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-029",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vocabulary",
+      "text": "The best synonym for “important” is ____.",
+      "options": [
+        "necessary",
+        "noisy",
+        "empty",
+        "ordinary"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-030",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vocabulary",
+      "text": "If you “borrow” something, you ____.",
+      "options": [
+        "give it forever",
+        "take it for a short time",
+        "buy it online",
+        "throw it away"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-031",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vocabulary",
+      "text": "A “deadline” is the time when something must be ____.",
+      "options": [
+        "started",
+        "finished",
+        "lost",
+        "broken"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-032",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Vocabulary",
+      "text": "Someone who is “reliable” ____.",
+      "options": [
+        "arrives late",
+        "can be trusted",
+        "talks too loudly",
+        "does not listen"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-033",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Vocabulary",
+      "text": "“To put off” a meeting means to ____ it.",
+      "options": [
+        "cancel forever",
+        "postpone",
+        "organize",
+        "attend"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-034",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Vocabulary",
+      "text": "A “major drawback” is a serious ____.",
+      "options": [
+        "advantage",
+        "problem",
+        "plan",
+        "result"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-035",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Vocabulary",
+      "text": "If evidence is “compelling”, it is ____.",
+      "options": [
+        "boring and weak",
+        "strong and convincing",
+        "easy to ignore",
+        "completely false"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-036",
+      "type": "reading",
+      "difficulty": 1,
+      "topic": "Reading",
+      "text": "What does Mina do before the lesson?",
+      "passageId": "en-text-a",
+      "options": [
+        "She goes home.",
+        "She talks to classmates.",
+        "She watches a film.",
+        "She teaches English."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-037",
+      "type": "reading",
+      "difficulty": 1,
+      "topic": "Reading",
+      "text": "How many students are in the class?",
+      "passageId": "en-text-a",
+      "options": [
+        "Nine",
+        "Ten",
+        "Twelve",
+        "Nineteen"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-038",
+      "type": "reading",
+      "difficulty": 1,
+      "topic": "Reading",
+      "text": "Why does Mina enjoy English?",
+      "passageId": "en-text-a",
+      "options": [
+        "The book is free.",
+        "The teacher uses interesting activities.",
+        "The class is very short.",
+        "She already speaks perfectly."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-039",
+      "type": "reading",
+      "difficulty": 1,
+      "topic": "Reading",
+      "text": "What does Mina want to do next month?",
+      "passageId": "en-text-a",
+      "options": [
+        "Start university",
+        "Travel abroad",
+        "Join a conversation club",
+        "Change her teacher"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-040",
+      "type": "reading",
+      "difficulty": 2,
+      "topic": "Reading",
+      "text": "The word “confidently” is closest in meaning to ____.",
+      "passageId": "en-text-a",
+      "options": [
+        "with fear",
+        "with difficulty",
+        "with certainty",
+        "with silence"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-041",
+      "type": "reading",
+      "difficulty": 2,
+      "topic": "Reading",
+      "text": "According to the text, flexible working can reduce ____.",
+      "passageId": "en-text-b",
+      "options": [
+        "salaries",
+        "stress",
+        "technology",
+        "experience"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-042",
+      "type": "reading",
+      "difficulty": 2,
+      "topic": "Reading",
+      "text": "What is one possible problem for new workers?",
+      "passageId": "en-text-b",
+      "options": [
+        "They may earn too much money.",
+        "They may learn less easily from experienced colleagues.",
+        "They always refuse to communicate.",
+        "They cannot use email."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-043",
+      "type": "reading",
+      "difficulty": 2,
+      "topic": "Reading",
+      "text": "Successful remote work needs clear ____.",
+      "passageId": "en-text-b",
+      "options": [
+        "expectations",
+        "holidays",
+        "uniforms",
+        "advertisements"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-044",
+      "type": "reading",
+      "difficulty": 2,
+      "topic": "Reading",
+      "text": "What may happen if companies ignore the important points?",
+      "passageId": "en-text-b",
+      "options": [
+        "Productivity may fall.",
+        "Offices become larger.",
+        "Everyone gets promoted.",
+        "Travel time increases for all staff."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-045",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "The writer's attitude is best described as ____.",
+      "passageId": "en-text-b",
+      "options": [
+        "balanced",
+        "angry",
+        "completely negative",
+        "uninterested"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-046",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "The main idea of Text C is that mistakes ____.",
+      "passageId": "en-text-c",
+      "options": [
+        "should always be punished",
+        "can help learning",
+        "are never important",
+        "mean a student is lazy"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-047",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "Why do mistakes help teachers?",
+      "passageId": "en-text-c",
+      "options": [
+        "They show what students have not understood.",
+        "They make lessons shorter.",
+        "They remove the need for homework.",
+        "They prove grammar is easy."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-048",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "A student who is afraid of errors may ____.",
+      "passageId": "en-text-c",
+      "options": [
+        "speak more often",
+        "improve more slowly",
+        "teach the class",
+        "never need practice"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-049",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "What is not helpful?",
+      "passageId": "en-text-c",
+      "options": [
+        "Noticing an error",
+        "Understanding an error",
+        "Using the correct form",
+        "Repeating the same error many times"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "en-050",
+      "type": "reading",
+      "difficulty": 3,
+      "topic": "Reading",
+      "text": "The phrase “The key is” means ____.",
+      "passageId": "en-text-c",
+      "options": [
+        "The door is closed",
+        "The most important thing is",
+        "The answer is hidden",
+        "The mistake is impossible"
+      ],
+      "answer": 1
+    }
+  ]
+}
