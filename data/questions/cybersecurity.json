@@ -2,128 +2,392 @@
   "passages": [],
   "questions": [
     {
-      "id": "sample-cyber-001",
+      "id": "cs-001",
       "type": "single",
       "difficulty": 1,
-      "topic": "Parollar",
-      "text": "Qaysi parol eng ishonchli?",
+      "topic": "Linux",
+      "text": "Linux’da joriy katalog manzilini qaysi buyruq ko‘rsatadi?",
       "options": [
-        "123456",
-        "qwerty2024",
-        "Toshkent",
-        "r7#Lq!2vX9@m"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "sample-cyber-002",
-      "type": "single",
-      "difficulty": 1,
-      "topic": "Ijtimoiy muhandislik",
-      "text": "Bankdan kelgandek koʻrinadigan xatda havolani bosib, karta maʼlumotlarini kiritish soʻralmoqda. Bu nima?",
-      "options": [
-        "Spam reklama",
-        "Fishing (phishing)",
-        "Tizim yangilanishi",
-        "Antivirus ogohlantirishi"
+        "ls",
+        "pwd",
+        "whoami"
       ],
       "answer": 1
     },
     {
-      "id": "sample-cyber-003",
+      "id": "cs-002",
       "type": "single",
       "difficulty": 1,
       "topic": "Tarmoq",
-      "text": "Sayt manzili https bilan boshlanishi nimani bildiradi?",
+      "text": "IPv4 manziliga qaysi misol mos keladi?",
       "options": [
-        "Sayt mutlaqo xavfsiz",
-        "Ulanish shifrlangan",
-        "Sayt davlatga tegishli",
-        "Sayt tez ishlaydi"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "sample-cyber-004",
-      "type": "single",
-      "difficulty": 2,
-      "topic": "Parollar",
-      "text": "Ikki bosqichli autentifikatsiya (2FA) nima uchun kerak?",
-      "options": [
-        "Parolni eslab qolishni osonlashtiradi",
-        "Parol oʻgʻirlansa ham akkauntni qoʻshimcha himoya qiladi",
-        "Internet tezligini oshiradi",
-        "Viruslarni oʻchiradi"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "sample-cyber-005",
-      "type": "single",
-      "difficulty": 2,
-      "topic": "Tarmoq",
-      "text": "Ochiq (parolsiz) Wi‑Fi tarmogʻida qaysi harakat eng xavfli?",
-      "options": [
-        "Yangiliklarni oʻqish",
-        "Ob-havoni koʻrish",
-        "Internet-bankka kirish",
-        "Musiqa tinglash"
+        "255.300.0.1",
+        "2001:db8::1",
+        "192.168.1.10"
       ],
       "answer": 2
     },
     {
-      "id": "sample-cyber-006",
+      "id": "cs-003",
       "type": "single",
-      "difficulty": 2,
-      "topic": "Ijtimoiy muhandislik",
-      "text": "Notanish odam oʻzini IT boʻlimi xodimi deb tanishtirib, parolingizni soʻramoqda. Toʻgʻri harakat qaysi?",
+      "difficulty": 1,
+      "topic": "Tarmoq",
+      "text": "DNS xizmatining asosiy vazifasi nima?",
       "options": [
-        "Parolni aytish",
-        "Parolning yarmini aytish",
-        "Rad etish va rasmiy kanal orqali tekshirish",
-        "Parolni SMS orqali yuborish"
+        "Domen nomini IP manzilga moslash",
+        "Tarmoq paketlarini shifrlash",
+        "IP manzilni qurilmaga tayinlash"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-004",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Linux",
+      "text": "Linux’da yashirin fayllarni ham ko‘rish uchun qaysi buyruq ishlatiladi?",
+      "options": [
+        "ls -l",
+        "ls -h",
+        "ls -a"
       ],
       "answer": 2
     },
     {
-      "id": "sample-cyber-007",
+      "id": "cs-005",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Tarmoq",
+      "text": "HTTPS standart holatda qaysi TCP portidan foydalanadi?",
+      "options": [
+        "443",
+        "8080",
+        "80"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-006",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vositalar",
+      "text": "Qaysi vosita tarmoq paketlarini tahlil qilish uchun ishlatiladi?",
+      "options": [
+        "Hashcat",
+        "Wireshark",
+        "Gobuster"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-007",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Xavfsizlik asoslari",
+      "text": "Phishing hujumining asosiy maqsadi nima?",
+      "options": [
+        "Tarmoq trafikini ortiqcha yuklash",
+        "Fayllarni yashirin tarzda shifrlash",
+        "Aldov orqali maxfiy ma’lumot olish"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-008",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Linux",
+      "text": "Linux’da fayl ruxsatlarini qaysi buyruq o‘zgartiradi?",
+      "options": [
+        "chown",
+        "chmod",
+        "chgrp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-009",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Vositalar",
+      "text": "Qaysi vosita ochiq portlarni aniqlash uchun ishlatiladi?",
+      "options": [
+        "Nmap",
+        "Burp Suite",
+        "John the Ripper"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-010",
+      "type": "single",
+      "difficulty": 1,
+      "topic": "Xavfsizlik asoslari",
+      "text": "Ikki faktorli autentifikatsiya (2FA) nimani talab qiladi?",
+      "options": [
+        "Ikki xil murakkab parol kiritishni",
+        "Parolni ikki marta tasdiqlashni",
+        "Ikki xil turdagi tasdiqlash omilini"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-011",
       "type": "single",
       "difficulty": 2,
-      "topic": "Kriptografiya",
-      "text": "Xeshlash (hashing) shifrlashdan nimasi bilan farq qiladi?",
+      "topic": "Linux",
+      "text": "Linux’da TCP va UDP tinglovchi soketlarini ko‘rish uchun qaysi buyruq mos?",
       "options": [
-        "Xeshdan asl maʼlumotni qayta tiklab boʻlmaydi",
-        "Xesh har safar boshqacha chiqadi",
-        "Xesh faqat rasmlar uchun ishlatiladi",
-        "Xeshlash ikki kalit talab qiladi"
+        "ss -tuln",
+        "ip addr",
+        "ps aux"
       ],
       "answer": 0
     },
     {
-      "id": "sample-cyber-008",
+      "id": "cs-012",
       "type": "single",
-      "difficulty": 3,
+      "difficulty": 2,
+      "topic": "Linux",
+      "text": "Linux’da chmod 640 file.txt buyrug‘idan keyin ruxsatlar qanday bo‘ladi?",
+      "options": [
+        "rw-r--r--",
+        "rw-r-----",
+        "rwxr-----"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-013",
+      "type": "single",
+      "difficulty": 2,
       "topic": "Tarmoq",
-      "text": "SQL-inʼeksiya hujumi qaysi zaiflikdan foydalanadi?",
+      "text": "TCP ulanishini o‘rnatishda paketlar ketma-ketligi qanday?",
       "options": [
-        "Foydalanuvchi kiritgan maʼlumot tekshirilmasdan soʻrovga qoʻshilishi",
-        "Kuchsiz Wi‑Fi signali",
-        "Eskirgan monitor",
-        "Brauzer tarixining tozalanmagani"
+        "ACK → SYN → SYN-ACK",
+        "SYN → ACK → FIN",
+        "SYN → SYN-ACK → ACK"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-014",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Veb xavfsizlik",
+      "text": "HTTP 403 status kodi nimani anglatadi?",
+      "options": [
+        "So‘ralgan resurs topilmadi",
+        "So‘rov tushunildi, ruxsat berilmadi",
+        "Serverda ichki xatolik yuz berdi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-015",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Vositalar",
+      "text": "Burp Suite Proxy moduli nima uchun ishlatiladi?",
+      "options": [
+        "HTTP so‘rovlarini tutish va ko‘rish",
+        "Tarmoq marshrutlarini tahlil qilish",
+        "Fayl xeshlarini hisoblab chiqish"
       ],
       "answer": 0
     },
     {
-      "id": "sample-cyber-009",
+      "id": "cs-016",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Veb xavfsizlik",
+      "text": "SQL Injection zaifligining asosiy sababi nima?",
+      "options": [
+        "Sessiya uchun qisqa muddat belgilash",
+        "Statik fayllarni keshda saqlash",
+        "Kiritilgan qiymatni SQL kodiga qo‘shish"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-017",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Veb xavfsizlik",
+      "text": "XSS zaifligida zararli skript odatda qayerda bajariladi?",
+      "options": [
+        "Foydalanuvchi brauzerida",
+        "Ma’lumotlar bazasi serverida",
+        "DNS serveri jarayonida"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-018",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Linux",
+      "text": "Linux’da SSH xizmati jurnallarini systemd orqali ko‘rish uchun qaysi buyruq mos? (Ubuntu)",
+      "options": [
+        "systemctl status cron",
+        "journalctl -u ssh",
+        "dmesg -T"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-019",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Xavfsizlik asoslari",
+      "text": "Xeshlashning shifrlashdan asosiy farqi nima?",
+      "options": [
+        "Xesh teskari ochish uchun mo‘ljallanmagan",
+        "Xesh faqat maxfiy kalit bilan yaratiladi",
+        "Xesh asl faylni qayta tiklashga xizmat qiladi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-020",
+      "type": "single",
+      "difficulty": 2,
+      "topic": "Tarmoq",
+      "text": "192.168.1.0/26 tarmog‘ida odatiy foydalaniladigan host manzillari soni nechta?",
+      "options": [
+        "64",
+        "126",
+        "62"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-021",
       "type": "single",
       "difficulty": 3,
-      "topic": "Kriptografiya",
-      "text": "Asimmetrik shifrlashda ochiq kalit bilan shifrlangan xabarni kim ocha oladi?",
+      "topic": "Vositalar",
+      "text": "Nmap natijasida TCP port filtered deb ko‘rsatilsa, bu nimani anglatadi?",
       "options": [
-        "Ochiq kalitga ega boʻlgan har kim",
-        "Yopiq (shaxsiy) kalit egasi",
-        "Server administratori",
-        "Hech kim"
+        "Port ochiq va xizmat javob bermoqda",
+        "Port yopiq va RST javobi qaytmoqda",
+        "Filtrlash sababli port holati noaniq"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-022",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Veb xavfsizlik",
+      "text": "IDOR zaifligining oldini olish uchun nima zarur?",
+      "options": [
+        "Obyekt identifikatorini Base64 formatlash",
+        "Har bir obyektga kirish huquqini tekshirish",
+        "Barcha API so‘rovlarini POST ga o‘tkazish"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-023",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Xavfsizlik asoslari",
+      "text": "Parollarni saqlash uchun qaysi algoritm eng mos?",
+      "options": [
+        "Argon2id",
+        "SHA-256",
+        "MD5"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-024",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Linux",
+      "text": "Linux’da SUID biti o‘rnatilgan bajariluvchi fayl odatda qanday ishlaydi?",
+      "options": [
+        "Joriy guruhning effektiv GID qiymati bilan",
+        "Faylni ishga tushirgan UID qiymati bilan",
+        "Fayl egasining effektiv UID qiymati bilan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-025",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Veb xavfsizlik",
+      "text": "SQL Injection’dan himoyalanishda qaysi usul eng samarali?",
+      "options": [
+        "SQL so‘rovlarini Base64 formatlash",
+        "Parametrli SQL so‘rovlaridan foydalanish",
+        "SQL so‘rovlarini HTTPS orqali uzatish"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-026",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Veb xavfsizlik",
+      "text": "SSRF zaifligi qaysi holatda yuzaga keladi?",
+      "options": [
+        "Brauzer tasdiqlanmagan skriptni bajarsa",
+        "Server xeshlarni ochiq matnda saqlasa",
+        "Server nazoratsiz manzilga so‘rov yuborsa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "cs-027",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Vositalar",
+      "text": "Wireshark’da faqat DNS paketlarini ko‘rsatadigan display filter qaysi?",
+      "options": [
+        "dns",
+        "port 53",
+        "tcp.port == 443"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-028",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Veb xavfsizlik",
+      "text": "Cookie’dagi HttpOnly atributi nimani cheklaydi?",
+      "options": [
+        "HTTP orqali cookie yuborilishini",
+        "JavaScript orqali cookie’ni o‘qishni",
+        "Cookie’ning boshqa saytdan yuborilishini"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "cs-029",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Veb xavfsizlik",
+      "text": "JWT imzosi tekshirilmasa, qanday xavf paydo bo‘ladi?",
+      "options": [
+        "Token mazmuni soxtalashtirilishi mumkin",
+        "Token avtomatik shifrlanib qolishi mumkin",
+        "Token muddati avtomatik uzayishi mumkin"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "cs-030",
+      "type": "single",
+      "difficulty": 3,
+      "topic": "Xavfsizlik asoslari",
+      "text": "CVSS va EPSS o‘rtasidagi asosiy farq nima?",
+      "options": [
+        "CVSS trafikni, EPSS server yuklanishini baholaydi",
+        "CVSS og‘irlikni, EPSS ekspluatatsiya ehtimolini baholaydi",
+        "CVSS ehtimolni, EPSS zaiflik og‘irligini baholaydi"
       ],
       "answer": 1
     }
